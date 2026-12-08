@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="954" viewBox="0 0 960 954" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">LangGraph 聊天记忆：最近 5 轮原文与旧对话摘要</title>
+  <desc id="desc">开始后读取问题并回答。若完整问答超过五轮，先把最早一轮合入旧摘要并移出原文，然后询问是否继续。至多五轮时直接询问。yes 回到提问，no 用旧摘要和最近原文生成整场总结并结束。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#415467"/></marker>
+    <marker id="green-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#147460"/></marker>
+    <marker id="gold-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0 0L10 5 0 10Z" fill="#986016"/></marker>
+    <style>
+      text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#182a39}
+      .heading{font-size:33px;font-weight:700}.sub{font-size:18px;fill:#445766}
+      .action{fill:#fff;stroke:#8396a3;stroke-width:1.6}.choice{fill:#fff5dc;stroke:#a87a2c;stroke-width:1.8}
+      .archive{fill:#e7f5ef;stroke:#28816c;stroke-width:1.8}.finalbox{fill:#e9f0fc;stroke:#5479ac;stroke-width:1.8}
+      .edge,.continue,.branch{fill:none;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+      .edge{stroke:#415467;marker-end:url(#arrow)}.continue{stroke:#147460;marker-end:url(#green-arrow)}.branch{stroke:#986016;marker-end:url(#gold-arrow)}
+      .label{font-size:22px;font-weight:650}.code{font-family:Consolas,"Liberation Mono",monospace;font-size:16px;fill:#455968}
+      .detail{font-size:17px;fill:#344b59}.branch-label{font-size:17px;font-weight:650;fill:#80500e}
+      .continue-label{font-size:18px;font-weight:650;fill:#116651}.term{font:600 16px Consolas,monospace;fill:white;letter-spacing:1px}
+    </style>
+  </defs>
+  <rect width="960" height="954" fill="#f8faf9"/>
+  <text x="48" y="56" class="heading">LangGraph 聊天记忆</text>
+  <text x="49" y="90" class="sub">最近 5 轮保留原文，更早的问答合入摘要。一次提问和一次回答算 1 轮。</text>
+  <path d="M48 108H912" stroke="#d5dfe0"/>
+  <g aria-label="流程连线">
+    <path class="edge" d="M350 160V180"/>
+    <path class="edge" d="M350 244V267"/>
+    <path class="edge" d="M350 354V382"/>
+    <path class="branch" d="M497 435H632"/>
+    <path class="edge" d="M350 488V554"/>
+    <path class="continue" d="M775 497V584Q775 588 771 588H510"/>
+    <path class="edge" d="M350 620V643"/>
+    <path class="continue" d="M206 692H77Q70 692 70 685V219Q70 212 77 212H190"/>
+    <path class="edge" d="M350 741V788"/>
+    <path class="edge" d="M350 867V894"/>
+  </g>
+  <g text-anchor="middle">
+    <rect x="301" y="124" width="98" height="35" rx="18" fill="#253d4e"/>
+    <text x="350" y="147" class="term">START</text>
+    <rect x="191" y="181" width="318" height="63" rx="12" class="action"/>
+    <text x="350" y="208" class="label">读取当前问题</text>
+    <text x="350" y="231" class="code">ask_question</text>
+    <rect x="164" y="268" width="372" height="86" rx="12" class="action"/>
+    <text x="350" y="298" class="label">生成回答，追加本轮问答</text>
+    <text x="350" y="323" class="detail">输入：旧摘要 + 最近原文 + 当前问题</text>
+    <text x="350" y="344" class="code">chatbot</text>
+    <path d="M350 383L496 435 350 487 204 435Z" class="choice"/>
+    <text x="350" y="432" class="label">原文窗口</text>
+    <text x="350" y="457" class="detail">超过 5 轮？</text>
+    <text x="566" y="417" class="branch-label">是 · 第 6 轮起</text>
+    <text x="419" y="527" class="detail">否 · 至多 5 轮</text>
+    <rect x="633" y="373" width="284" height="123" rx="12" class="archive"/>
+    <text x="775" y="403" class="label">更新旧对话摘要</text>
+    <text x="775" y="431" class="detail">旧摘要 + 最早 1 轮 → 新摘要</text>
+    <text x="775" y="455" class="detail">成功后移出该轮，保留最近 5 轮</text>
+    <text x="775" y="482" class="code">summarize_oldest</text>
+    <rect x="191" y="555" width="318" height="65" rx="12" class="action"/>
+    <text x="350" y="582" class="label">读取用户的继续 / 结束选择</text>
+    <text x="350" y="607" class="code">ask_another_question</text>
+    <path d="M350 644L493 692 350 740 207 692Z" class="choice"/>
+    <text x="350" y="699" class="label">继续聊天？</text>
+    <text x="139" y="674" class="continue-label">yes / y</text>
+    <text x="401" y="772" class="detail">no / n</text>
+    <rect x="169" y="789" width="362" height="78" rx="12" class="finalbox"/>
+    <text x="350" y="816" class="label">生成整场总结</text>
+    <text x="350" y="840" class="detail">已有旧摘要 + 当前窗口内的全部原文</text>
+    <text x="350" y="860" class="code">finalize_summary</text>
+    <rect x="301" y="895" width="98" height="35" rx="18" fill="#253d4e"/>
+    <text x="350" y="918" class="term">END</text>
+  </g>
+</svg>
