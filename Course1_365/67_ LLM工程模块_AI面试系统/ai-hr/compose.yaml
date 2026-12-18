@@ -1,0 +1,41 @@
+# 单用户版只在本机发布 Web 端口。FastAPI 和数据库均不对局域网暴露。
+name: ai-hr
+services:
+  backend:
+    build: ./backend
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:?请在项目根目录 .env 中配置 OPENAI_API_KEY}
+      OPENAI_PROXY: ${OPENAI_PROXY:-}
+      AI_HR_MODEL: ${AI_HR_MODEL:-gpt-6-luna}
+      AI_HR_DOCKER_PROXY: ${AI_HR_DOCKER_PROXY:-}
+      AI_HR_IN_DOCKER: "1"
+      AI_HR_DATA_DIR: /app/data
+    volumes:
+      # 同时持久化业务数据、LangGraph 检查点和 SQLite 日志。
+      - ./data:/app/data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    expose:
+      - "8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/api/health', timeout=4)"]
+      interval: 10s
+      timeout: 5s
+      start_period: 15s
+      retries: 5
+    restart: unless-stopped
+    stop_grace_period: 25s
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:${AI_HR_PORT:-8080}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/api/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 4
+    restart: unless-stopped

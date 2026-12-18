@@ -1,0 +1,400 @@
+/* 所有页面共享的颜色、排版和容器。使用系统中文字体，避免依赖外部字体服务。 */
+:root {
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    'PingFang SC',
+    'Microsoft YaHei',
+    'Noto Sans SC',
+    sans-serif;
+  color: #192139;
+  background: #f6f8fd;
+  --ink: #192139;
+  --secondary: #626c83;
+  --accent: #5549e9;
+  --line: #e7eaf3;
+  --nav-height: 72px;
+}
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol {
+  margin: 0;
+}
+body {
+  min-width: 320px;
+  -webkit-font-smoothing: antialiased;
+}
+h1,
+h2,
+h3,
+h4 {
+  color: var(--ink);
+  line-height: 1.4;
+}
+h1 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+}
+h2 {
+  font-size: 18px;
+  font-weight: 650;
+}
+h3 {
+  font-size: 16px;
+}
+h4 {
+  font-size: 14px;
+}
+button,
+input,
+textarea {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.16s ease;
+}
+a:hover {
+  color: #3831bd;
+}
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #8a85f7;
+  outline-offset: 4px;
+}
+.ant-app {
+  color: var(--ink);
+  font-family: inherit;
+}
+.wrap {
+  width: min(1160px, 92vw);
+  margin-inline: auto;
+}
+.regular-main {
+  padding: 32px 0 52px;
+}
+.topbar {
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+.header-content,
+.brand,
+.header-tools,
+nav,
+.help,
+.local,
+.back,
+.primary-link,
+.section-title,
+.page-title,
+.section-title a,
+.page-title a {
+  display: flex;
+  align-items: center;
+}
+.header-content {
+  height: calc(var(--nav-height) - 1px);
+  gap: 72px;
+}
+.brand {
+  gap: 10px;
+  color: #171d38;
+  font-weight: 750;
+  letter-spacing: -0.4px;
+  font-size: 21px;
+  white-space: nowrap;
+}
+.brand img {
+  width: 37px;
+  height: 37px;
+}
+nav {
+  gap: 42px;
+  height: 100%;
+}
+nav a {
+  color: #575e75;
+  line-height: 1.4;
+  font-size: 15px;
+  font-weight: 500;
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+nav a.active {
+  color: var(--accent);
+  font-weight: 650;
+}
+nav a.active:after {
+  content: '';
+  height: 3px;
+  background: var(--accent);
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  border-radius: 4px 4px 0 0;
+}
+.header-tools {
+  margin-left: auto;
+  gap: 20px;
+}
+.help {
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  color: #5e6882;
+  gap: 7px;
+}
+.help:hover {
+  color: var(--accent);
+}
+.help .anticon {
+  font-size: 17px;
+}
+.local {
+  font-size: 13px;
+  color: var(--secondary);
+  gap: 7px;
+  border-left: 1px solid #e0e4ed;
+  padding-left: 20px;
+}
+.local .anticon {
+  color: #20ae83;
+  font-size: 14px;
+}
+.guide-note {
+  padding: 18px;
+  background: #f5f6ff;
+  border-radius: 12px;
+  font-weight: 600;
+  margin-top: 30px;
+}
+.guide-note p {
+  font-weight: 400;
+  color: var(--secondary);
+  margin: 7px 0;
+}
+.panel {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 3px 12px rgba(35, 48, 95, 0.026);
+}
+.primary-link {
+  display: inline-flex;
+  height: 49px;
+  padding: 0 25px;
+  gap: 15px;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(102deg, #5e52f5, #5145e5);
+  box-shadow: 0 6px 16px #5649ea30;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+.primary-link:hover {
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px #5649ea47;
+}
+.primary-link.small {
+  height: 41px;
+  padding: 0 18px;
+  font-size: 14px;
+  gap: 8px;
+  border-radius: 10px;
+}
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 220px;
+  color: var(--secondary);
+}
+.section-title,
+.page-title {
+  justify-content: space-between;
+  gap: 16px;
+}
+.section-title {
+  margin-bottom: 20px;
+}
+.section-title a,
+.back {
+  gap: 5px;
+}
+.section-title a .anticon {
+  font-size: 11px;
+}
+.page-title {
+  margin: 3px 0 24px;
+}
+.page-title p {
+  color: var(--secondary);
+  margin-top: 6px;
+  font-size: 14px;
+}
+.back {
+  color: var(--secondary);
+  width: fit-content;
+  white-space: nowrap;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 20px;
+  gap: 6px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #5451d7;
+  background: #f0efff;
+  white-space: nowrap;
+}
+.badge i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.badge-completed {
+  background: #e9f9f1;
+  color: #14845f;
+}
+.badge-failed {
+  background: #fff1ec;
+  color: #ab4b20;
+}
+.badge-ended_early {
+  color: #747e96;
+  background: #eef1f7;
+}
+@media (max-width: 950px) {
+  .header-content {
+    gap: 36px;
+  }
+  nav {
+    gap: 26px;
+  }
+}
+@media (max-width: 760px) {
+  :root {
+    --nav-height: 62px;
+  }
+  .wrap {
+    width: calc(100% - 32px);
+  }
+  .header-content {
+    gap: 24px;
+  }
+  .local {
+    display: none;
+  }
+  .brand {
+    font-size: 18px;
+    gap: 7px;
+  }
+  .brand img {
+    width: 32px;
+    height: 32px;
+  }
+  .help span:not(.anticon) {
+    display: none;
+  }
+  .help .anticon {
+    font-size: 19px;
+  }
+  .regular-main {
+    padding-top: 22px;
+  }
+  .panel {
+    border-radius: 14px;
+  }
+  .page-title {
+    align-items: flex-start;
+    margin-top: 0;
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  h2 {
+    font-size: 17px;
+  }
+}
+@media (max-width: 560px) {
+  .header-content {
+    gap: 0;
+    justify-content: space-between;
+  }
+  .header-tools {
+    margin-left: 0;
+  }
+  .brand {
+    font-size: 16px;
+  }
+  .brand img {
+    width: 28px;
+    height: 28px;
+  }
+  nav {
+    gap: 16px;
+  }
+  nav a {
+    font-size: 13px;
+  }
+  .page-title p {
+    font-size: 13px;
+  }
+  .primary-link.small {
+    white-space: nowrap;
+    font-size: 13px;
+    height: 36px;
+    padding: 0 12px;
+  }
+}
+@media (max-width: 365px) {
+  .wrap {
+    width: calc(100% - 24px);
+  }
+  nav {
+    gap: 12px;
+  }
+  .brand {
+    font-size: 15px;
+  }
+  .brand img {
+    width: 25px;
+    height: 25px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,530 @@
+/* 面试页面占满剩余视口。对话单独滚动，题目和回答操作始终可见。 */
+.room-main {
+  display: flex;
+  flex-direction: column;
+  height: calc(100dvh - var(--nav-height));
+  min-height: 630px;
+  padding: 22px 0 26px;
+  gap: 18px;
+}
+.room-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+}
+.room-title h1 {
+  font-size: 21px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.room-title .back {
+  padding-right: 16px;
+  border-right: 1px solid #d8deea;
+}
+.end-actions {
+  margin-left: auto;
+  white-space: nowrap;
+}
+.end-actions .ant-btn {
+  height: 33px;
+  border-radius: 9px;
+  padding: 0 13px;
+}
+.preparing {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 40px 16px;
+  text-align: center;
+  background: radial-gradient(ellipse at 51% 40%, #ebedff, white 65%);
+}
+.preparing h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.preparing p {
+  color: var(--secondary);
+  max-width: 510px;
+}
+.preparing img {
+  width: min(380px, 90%);
+}
+.interview-grid {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 245px minmax(0, 1fr);
+  gap: 20px;
+}
+.progress-panel {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: auto;
+}
+.progress-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.progress-title strong {
+  font-size: 20px;
+  color: var(--accent);
+}
+.progress-title small {
+  font-size: 13px;
+  color: var(--secondary);
+  font-weight: 500;
+}
+.progress-items {
+  list-style: none;
+  padding: 0;
+  margin: 27px 0;
+}
+.progress-items li {
+  display: flex;
+  align-items: center;
+  position: relative;
+  gap: 14px;
+  font-size: 14px;
+}
+.progress-items li:not(:last-child) {
+  margin-bottom: clamp(15px, 3.7vh, 36px);
+}
+.progress-items li:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 44px;
+  left: 15px;
+  height: clamp(15px, 3.7vh, 36px);
+  border-left: 1px dashed #dadeee;
+}
+.progress-items b {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  color: #7d879f;
+  background: #f5f6fa;
+  border: 1px solid #edf0f6;
+  border-radius: 50%;
+}
+.progress-items small {
+  display: block;
+  color: #7b8599;
+  margin-top: 2px;
+  font-size: 12px;
+}
+.progress-items strong {
+  color: #585f7b;
+  font-weight: 550;
+}
+.progress-items .current b {
+  background: var(--accent);
+  color: white;
+  box-shadow: 0 0 0 4px #f0eeff;
+}
+.progress-items .finished b {
+  color: #188667;
+  background: #e7f8f2;
+}
+.progress-items .current strong,
+.progress-items .current small {
+  color: var(--accent);
+}
+.progress-note {
+  color: var(--secondary);
+  background: #f7f8ff;
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: auto;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.progress-note .anticon {
+  color: var(--accent);
+  margin-right: 6px;
+}
+.chat-panel {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-height: 0;
+}
+.current-question {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px 24px;
+  border-bottom: 1px solid var(--line);
+}
+.current-question > span {
+  color: var(--accent);
+  background: #eeedff;
+  padding: 3px 10px;
+  white-space: nowrap;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 550;
+}
+.current-question h2 {
+  font-size: 16px;
+  line-height: 1.7;
+  max-height: 5.1em;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.messages {
+  flex: 1;
+  min-height: 90px;
+  padding: 20px 24px 8px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #dce0ee transparent;
+}
+.chat-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 19px;
+}
+.chat-line.user {
+  flex-direction: row-reverse;
+}
+.chat-line img {
+  border-radius: 12px;
+}
+.user-avatar {
+  width: 34px;
+  height: 34px;
+  font-size: 17px;
+  display: grid;
+  place-items: center;
+  background: #edf0fa;
+  color: #6d79a0;
+  border-radius: 12px;
+  flex: none;
+}
+.bubble {
+  width: fit-content;
+  max-width: 80%;
+  border-radius: 3px 15px 15px;
+  padding: 12px 16px;
+  background: #f4f6fb;
+  color: #2f394d;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 15px;
+  line-height: 1.75;
+}
+.user .bubble {
+  background: #5d55e6;
+  color: white;
+  border-radius: 15px 3px 15px 15px;
+}
+.bubble-question {
+  margin-top: 8px;
+  font-weight: 550;
+  color: var(--ink);
+}
+.bubble-question b {
+  color: var(--accent);
+  margin-right: 9px;
+  font-size: 13px;
+}
+.cursor {
+  display: inline-block;
+  height: 1em;
+  vertical-align: -0.1em;
+  width: 2px;
+  background: var(--accent);
+  margin-left: 3px;
+  animation: blink 0.85s steps(1) infinite;
+}
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+.responding,
+.scoring {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #727b93;
+  padding: 4px 0 15px 46px;
+  font-size: 13px;
+}
+.scoring,
+.chat-footer {
+  padding: 24px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+  justify-content: center;
+  color: var(--secondary);
+}
+.composer {
+  padding: 0 22px 20px;
+  border-top: 1px solid #f0f1f7;
+  box-shadow: 0 -4px 14px #5864a206;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+.original,
+.draft {
+  font-size: 13px;
+  color: #5753ac;
+  border-radius: 9px;
+  background: #f2f2ff;
+  margin: 10px 0 0;
+  padding: 8px 13px;
+}
+.original {
+  display: flex;
+  gap: 4px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.original details {
+  flex: 1 0 165px;
+  min-width: 0;
+}
+.original .ant-btn {
+  height: 22px;
+  font-size: 13px;
+}
+.composer summary {
+  cursor: pointer;
+}
+.composer details p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: #4a5078;
+  padding: 5px 0;
+  max-height: min(11vh, 116px);
+  overflow: auto;
+}
+.draft summary span {
+  float: right;
+}
+.quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 11px 0;
+}
+.quick-actions .ant-btn {
+  font-size: 13px;
+  color: #687086;
+}
+.quick-actions .ant-btn:disabled {
+  color: #929bb3;
+}
+.editor {
+  padding: 10px 12px 12px;
+  border: 1px solid #dce1ee;
+  border-radius: 14px;
+  transition:
+    box-shadow 0.15s,
+    border-color 0.15s;
+}
+.editor:focus-within {
+  border-color: #9991fd;
+  box-shadow: 0 0 0 3px #f4f2ff;
+}
+.editor .ant-input {
+  font-size: 15px;
+  padding: 3px 4px;
+  resize: none;
+}
+.editor-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 7px;
+}
+.editor-bar small {
+  flex: 1;
+  color: #828aa0;
+  margin-left: 4px;
+  font-size: 12px;
+}
+.editor-bar .too-long {
+  color: #c1314a;
+}
+.editor-bar .ant-btn {
+  height: 36px;
+}
+@media (max-width: 950px) {
+  .interview-grid {
+    grid-template-columns: 195px minmax(0, 1fr);
+    gap: 14px;
+  }
+  .progress-panel {
+    padding: 19px;
+  }
+  .composer {
+    padding: 0 16px 16px;
+  }
+  .quick-actions {
+    gap: 4px;
+  }
+  .current-question {
+    padding: 16px 18px;
+  }
+  .messages {
+    padding: 16px 18px;
+  }
+}
+@media (max-width: 760px) {
+  .room-main {
+    padding: 12px 0;
+    gap: 10px;
+    min-height: 565px;
+  }
+  .room-title {
+    gap: 8px;
+    min-height: 29px;
+  }
+  .room-title h1 {
+    font-size: 16px;
+  }
+  .room-title .back {
+    font-size: 0;
+    padding: 0;
+    gap: 0;
+    border: 0;
+  }
+  .room-title .back .anticon {
+    font-size: 16px;
+  }
+  .end-actions .ant-btn {
+    font-size: 12px;
+    height: 28px;
+    padding-inline: 8px;
+  }
+  .interview-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+  .progress-panel {
+    flex: none;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    overflow: visible;
+  }
+  .progress-items,
+  .progress-note,
+  .progress-title {
+    display: none;
+  }
+  .progress-panel .ant-progress {
+    display: flex;
+    margin: 0;
+  }
+  .chat-panel {
+    flex: 1;
+  }
+  .current-question {
+    padding: 13px;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .current-question > span {
+    font-size: 12px;
+    padding: 2px 6px;
+  }
+  .current-question h2 {
+    font-size: 14px;
+    line-height: 1.55;
+    max-height: 4.65em;
+  }
+  .messages {
+    padding: 14px 12px 4px;
+  }
+  .chat-line {
+    gap: 7px;
+    margin-bottom: 12px;
+  }
+  .chat-line img,
+  .user-avatar {
+    width: 27px;
+    height: 27px;
+    border-radius: 9px;
+    font-size: 15px;
+  }
+  .bubble {
+    font-size: 14px;
+    padding: 9px 12px;
+    max-width: 87%;
+  }
+  .composer {
+    padding: 0 10px 10px;
+  }
+  .quick-actions {
+    padding: 7px 0;
+    justify-content: space-between;
+    gap: 0;
+  }
+  .quick-actions .ant-btn {
+    font-size: 12px;
+    gap: 4px;
+    padding-inline: 4px;
+  }
+  .editor {
+    padding: 6px 7px 8px;
+  }
+  .editor .ant-input {
+    font-size: 14px;
+  }
+  .editor-bar .ant-btn {
+    height: 33px;
+    font-size: 13px;
+    padding: 0 10px;
+  }
+  .editor-bar small:not(.too-long) {
+    font-size: 0;
+  }
+  .editor-bar {
+    gap: 6px;
+    margin-top: 3px;
+  }
+  .original,
+  .draft {
+    font-size: 12px;
+    padding: 7px 9px;
+    margin-top: 7px;
+  }
+  .original .ant-btn {
+    font-size: 12px;
+    padding: 0 4px;
+  }
+  .original details {
+    flex-basis: 100%;
+  }
+  .chat-footer {
+    padding: 12px;
+  }
+  .room-title .badge {
+    font-size: 11px;
+    padding: 3px 6px;
+  }
+}
+@media (max-width: 370px) {
+  .quick-actions .anticon {
+    display: none;
+  }
+}
