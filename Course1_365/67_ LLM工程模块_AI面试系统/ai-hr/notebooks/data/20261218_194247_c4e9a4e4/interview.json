@@ -1,0 +1,73 @@
+{
+  "job_intention": "前端开发工程师（React / TypeScript）",
+  "status": "completed",
+  "interviews": [
+    {
+      "category": "专业技能",
+      "question": "在 TypeScript 中，如何为一个可能返回数据或错误信息的函数设计联合类型，并通过类型缩小安全地处理两种结果？",
+      "difficulty": "基础",
+      "evaluation_points": [
+        "能设计清晰的联合类型结构",
+        "能说明如何通过判别字段进行类型缩小",
+        "能说明未处理分支时如何发现问题"
+      ],
+      "question_id": 1,
+      "answer": "我会定义 type Result<T> = { ok: true; data: T } | { ok: false; error: string }，函数返回 Result<Order>。ok 是字面量判别字段。if (result.ok) 分支只读 result.data，else 分支只读 result.error。两种结构互斥，编译器会阻止在失败分支误读 data，不需要用 as 强制断言。",
+      "status": "answered"
+    },
+    {
+      "category": "专业技能",
+      "question": "React 中，组件状态更新后发生重新渲染的基本机制是什么？",
+      "difficulty": "基础",
+      "evaluation_points": [
+        "能说明状态更新与重新渲染的关系",
+        "能区分组件状态与普通局部变量",
+        "能说明父组件重新渲染对子组件的影响"
+      ],
+      "question_id": 2,
+      "answer": "我调用 useState 返回的更新函数时，React 会把更新加入队列并安排渲染，同一轮中的多个更新可能被批处理。\n渲染阶段会用新状态执行组件函数得到新的元素树，React 再与上次的树进行协调，判断哪些节点能复用。\n最后进入提交阶段，只对真实 DOM 做必要的更新。比如订单列表里仅一行的状态变了，不必重建整张表；如果新旧状态按 Object.is 相同，React 还可能跳过更新。",
+      "status": "answered"
+    },
+    {
+      "category": "项目经验",
+      "question": "在你开发的电商后台订单列表中，组合筛选条件变化时如何处理分页状态与查询请求之间的关系？",
+      "difficulty": "中等",
+      "evaluation_points": [
+        "能说明筛选条件和分页参数如何组织",
+        "能说明筛选变化时分页状态如何处理",
+        "能说明如何避免旧请求结果覆盖新查询结果"
+      ],
+      "question_id": 3,
+      "answer": "订单页把筛选表单草稿与生效的查询条件分开。点击查询时用一次 reducer 更新，提交新条件并把页码重置为 1，保留每页条数，避免新条件与旧页码先发出一次错误请求。翻页只改页码，统一用生效条件、页码和每页条数生成请求键。连续操作时取消旧请求，用请求序号防止旧响应覆盖新数据。",
+      "status": "answered"
+    },
+    {
+      "category": "项目经验",
+      "question": "你为团队搭建的表单组件库如何设计字段校验与异步搜索能力，以兼顾组件复用和业务差异？",
+      "difficulty": "中等",
+      "evaluation_points": [
+        "能说明字段校验规则的配置方式",
+        "能说明异步搜索的触发与结果处理方式",
+        "能说明组件接口如何承载业务差异",
+        "能说明如何处理校验或搜索过程中的状态"
+      ],
+      "question_id": 4,
+      "answer": "基础字段通过 value 和 onChange 受控，rules 支持同步和异步校验，可以配置在失焦或提交时触发。异步搜索由调用方传入按关键词返回选项的函数，组件内部做防抖、取消过期请求，统一展示加载、错误和空结果。业务页面可以传自定义校验器和选项渲染函数。",
+      "status": "answered"
+    },
+    {
+      "category": "场景应用",
+      "question": "如果需要在 React 和 TypeScript 中实现一个数据量很大的订单列表，并支持组合筛选、分页和导出，你会如何拆分组件与数据处理流程？",
+      "difficulty": "进阶",
+      "evaluation_points": [
+        "能说明列表、筛选、分页和导出职责的划分",
+        "能说明筛选与分页状态如何协同",
+        "能提出长列表渲染性能的处理思路",
+        "能说明导出数据范围与当前筛选条件的关系"
+      ],
+      "question_id": 5,
+      "answer": "我会让 OrdersPage 统一管理生效条件、排序、页码和选中订单 ID。FilterForm 保留草稿，OrderTable 只渲染传入的行，Pagination 和 ExportButton 通过事件回调交互。用 TypeScript 定义查询参数、订单和分页响应，useOrders 负责按参数请求服务端分页，处理加载、取消过时请求和错误重试。普通分页足够时不引入虚拟化，长列表卡顿时才渲染可视区和缓冲行。导出全部结果时冻结筛选条件，不传分页参数，由后台生成文件，前端显示任务进度与下载链接。",
+      "status": "answered"
+    }
+  ]
+}

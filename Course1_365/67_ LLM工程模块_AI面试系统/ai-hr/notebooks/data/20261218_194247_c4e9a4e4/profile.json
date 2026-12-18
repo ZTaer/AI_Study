@@ -1,0 +1,15 @@
+{
+  "job_intention": "前端开发工程师（React / TypeScript）",
+  "skills": [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "CSS",
+    "前端性能优化",
+    "组件设计"
+  ],
+  "project_experience": [
+    "用 React 和 TypeScript 开发电商后台的订单列表，负责组合筛选、分页、导出和长列表优化",
+    "为团队搭建可复用的表单组件库，支持字段校验和异步搜索"
+  ]
+}

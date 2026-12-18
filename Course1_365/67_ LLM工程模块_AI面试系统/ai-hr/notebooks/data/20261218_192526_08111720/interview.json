@@ -1,0 +1,68 @@
+{
+  "job_intention": "前端开发工程师（React / TypeScript）",
+  "status": "completed",
+  "interviews": [
+    {
+      "category": "专业技能",
+      "question": "在 TypeScript 中，如何为一个包含不同类型字段的对象定义联合类型，并利用类型收窄安全地处理各类型？",
+      "difficulty": "基础",
+      "evaluation_points": [
+        "能区分联合类型与交叉类型",
+        "能说明常见类型收窄方式",
+        "能说明如何处理未覆盖的分支"
+      ],
+      "question_id": 1,
+      "answer": "我会用可辨识联合来定义表单字段，例如 type Field = { kind: 'text'; value: string } | { kind: 'number'; value: number }。用 switch (field.kind) 做收窄，text 分支可以调用 value.trim()，number 分支用 value.toFixed(2)。默认分支把 field 赋给 never 做穷尽检查，新增类型时编译器会提醒我漏了分支。单个字段是 string | number 时也可以用 typeof 收窄。"
+    },
+    {
+      "category": "专业技能",
+      "question": "在 React 中，组件状态更新后会触发什么渲染行为，哪些因素会影响组件是否重新渲染？",
+      "difficulty": "中等",
+      "evaluation_points": [
+        "能说明状态更新与重新渲染的关系",
+        "能说明父组件渲染对子组件的影响",
+        "能指出 memo、useMemo 或 useCallback 的适用条件"
+      ],
+      "question_id": 2,
+      "answer": "调用 setState 后，React 会安排更新，并可能把多次更新合并。渲染阶段重新执行组件得到新的元素树，与上一次结果比较，提交阶段只改动需要更新的 DOM。父组件重新渲染时默认也会执行其子组件。相同的 state 值可能按 Object.is 跳过更新，React.memo 可以在 props 浅比较相同时跳过父级带来的渲染，但组件自身状态和订阅的 Context 变化仍会触发更新。每次新建的对象或函数会影响 props 比较，我会先用 Profiler 定位再优化。"
+    },
+    {
+      "category": "项目经验",
+      "question": "你在电商后台订单列表中如何组织组合筛选与分页状态，并处理筛选条件变化后的分页行为？",
+      "difficulty": "中等",
+      "evaluation_points": [
+        "能说明筛选条件与分页状态的组织方式",
+        "能说明筛选条件变化时的页码处理",
+        "能描述筛选与数据请求之间的衔接"
+      ],
+      "question_id": 3,
+      "answer": "订单页用一个 reducer 管理已生效的 filters、page 和 pageSize，表单中未提交的输入单独保存。点击查询时一次性提交新条件并把 page 重置为 1，保留 pageSize，避免在旧页码查新条件导致空列表。翻页只改 page，改变每页条数也回第一页。请求参数统一从这份状态派生，旧请求用 AbortController 取消，防止慢响应覆盖新结果。生效条件和分页同步到 URL，方便从订单详情返回原来的列表。"
+    },
+    {
+      "category": "项目经验",
+      "question": "你搭建的可复用表单组件库如何设计字段校验与异步搜索的接口，以兼顾复用性和差异化需求？",
+      "difficulty": "中等",
+      "evaluation_points": [
+        "能说明校验规则的配置方式",
+        "能说明异步搜索的触发与结果处理方式",
+        "能说明组件接口如何支持不同字段需求",
+        "能说明组件库如何管理状态与错误反馈"
+      ],
+      "question_id": 4,
+      "answer": "我把校验规则做成 rules 属性，异步搜索让业务方传一个 onSearch 函数，这样不同页面就能复用。"
+    },
+    {
+      "category": "场景应用",
+      "question": "如果电商后台订单列表需要同时支持组合筛选、分页、导出和大量数据展示，你会如何设计前端状态流转与渲染方案？",
+      "difficulty": "进阶",
+      "evaluation_points": [
+        "能说明筛选、分页与查询状态之间的关系",
+        "能说明导出数据范围与当前列表数据的区别",
+        "能提出适用于长列表的渲染方案",
+        "能说明加载、错误或并发请求的处理方式"
+      ],
+      "question_id": 5,
+      "answer": "我会把表单草稿、已生效的查询条件和接口返回的列表分开。用户点查询时提交条件并回第一页，翻页保留条件。以条件、排序、页码和每页条数作为请求键，后端筛选分页，前端取消旧请求并区分加载、空结果和可重试错误。普通分页直接渲染，大页实测卡顿时用虚拟列表，只渲染视口和少量缓冲行，以订单 ID 为稳定 key，跨页勾选也按 ID 保存。导出全部匹配订单时冻结当时的筛选快照，不带分页参数，提交后台异步任务，显示进度，成功后下载，失败可重试。我会用 Profiler 和浏览器性能面板对比提交耗时、DOM 数量和滚动帧率。"
+    }
+  ]
+}
