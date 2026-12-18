@@ -1,0 +1,9 @@
+﻿id,file_name,duration,transcript,status,error
+1,Track1.wav,6.5,"I'm a sound engineer turned data scientist, curious about machine learning and artificial intelligence.",success,
+2,Track2.wav,7.5,"My professional background is primarily in media production with a focus on audio, IT and communications.",success,
+3,Track3.wav,6.5,"Over the years, I've developed a strong interest in digital signal processing, sound and music computing.",success,
+4,Track4.wav,6.525,"As a graduate of sound engineering, I make it a priority to strike a balance between art and technology in my work.",success,
+5,Track5.wav,3.569,I believe that nowadays data is the key to everything.,success,
+6,Track6.wav,5.103,"Not only can it provide a rational explanation for complicated scientific puzzles,",success,
+7,Track7.wav,4.359,But it can also give you efficient methodologies for solving problems.,success,
+8,Track8.wav,6.832,"From the website cookies you've been asked to accept while surfing the web, to the sonification of a supermassive black hole.",success,

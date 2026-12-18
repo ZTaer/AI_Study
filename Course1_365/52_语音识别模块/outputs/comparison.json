@@ -1,0 +1,147 @@
+{
+  "mode": "benchmark",
+  "language": "en",
+  "denoise_method": "deepfilternet",
+  "info": {
+    "sr": 44100,
+    "channels": 1,
+    "bits": 24,
+    "duration": 23.511814058956915
+  },
+  "analysis": {
+    "peak_dbfs": -1.36,
+    "rms_dbfs": -20.47,
+    "frame_p10_dbfs": -30.09
+  },
+  "denoise_time": 1.7321,
+  "runs": [
+    {
+      "engine": "local",
+      "kind": "raw",
+      "model": "openai/whisper-large-v3-turbo",
+      "cached": false,
+      "text": "My name is Ivan and I am excited to have you as part of our learning community. Before we get started, I'd like to tell you a little bit about myself. I'm a sound engineer turned data scientist, curious about machine learning and artificial intelligence. My professional background is primarily in media production with a focus on audio, IT and communications.",
+      "seconds": 0.4666
+    },
+    {
+      "engine": "local",
+      "kind": "clean",
+      "model": "openai/whisper-large-v3-turbo",
+      "cached": false,
+      "text": "My name is Ivan and I am excited to have you as part of our learning community. Before we get started, I'd like to tell you a little bit about myself. I'm a sound engineer turned data scientist, curious about machine learning and artificial intelligence. My professional background is primarily in media production with a focus on audio, IT and communications.",
+      "seconds": 0.4615
+    },
+    {
+      "engine": "openai",
+      "kind": "raw",
+      "model": "gpt-transcribe",
+      "text": "My name is Ivan, and I am excited to have you as part of our learning community. Before we get started, I'd like to tell you a little bit about myself. I'm a sound engineer turned data scientist, curious about machine learning and artificial intelligence. My professional background is primarily in media production, with a focus on audio, IT, and communications.",
+      "seconds": 3.6045,
+      "cached": true
+    },
+    {
+      "engine": "openai",
+      "kind": "clean",
+      "model": "gpt-transcribe",
+      "text": "My name is Ivan, and I am excited to have you as part of our learning community. Before we get started, I'd like to tell you a little bit about myself. I'm a sound engineer turned data scientist, curious about machine learning and artificial intelligence. My professional background is primarily in media production, with a focus on audio, IT, and communications.",
+      "seconds": 2.8832,
+      "cached": true
+    }
+  ],
+  "ref_norm": "my name is ivan and i am excited to have you as part of our learning community before we get started i'd like to tell you a little bit about myself i'm a sound engineer turned data scientist curious about machine learning and artificial intelligence my professional background is primarily in media production with a focus on audio it and communications",
+  "hypotheses": {
+    "local_raw": "my name is ivan and i am excited to have you as part of our learning community before we get started i'd like to tell you a little bit about myself i'm a sound engineer turned data scientist curious about machine learning and artificial intelligence my professional background is primarily in media production with a focus on audio it and communications",
+    "local_clean": "my name is ivan and i am excited to have you as part of our learning community before we get started i'd like to tell you a little bit about myself i'm a sound engineer turned data scientist curious about machine learning and artificial intelligence my professional background is primarily in media production with a focus on audio it and communications",
+    "openai_raw": "my name is ivan and i am excited to have you as part of our learning community before we get started i'd like to tell you a little bit about myself i'm a sound engineer turned data scientist curious about machine learning and artificial intelligence my professional background is primarily in media production with a focus on audio it and communications",
+    "openai_clean": "my name is ivan and i am excited to have you as part of our learning community before we get started i'd like to tell you a little bit about myself i'm a sound engineer turned data scientist curious about machine learning and artificial intelligence my professional background is primarily in media production with a focus on audio it and communications"
+  },
+  "scores": [
+    {
+      "engine": "local",
+      "kind": "raw",
+      "model": "openai/whisper-large-v3-turbo",
+      "cached": false,
+      "text": "My name is Ivan and I am excited to have you as part of our learning community. Before we get started, I'd like to tell you a little bit about myself. I'm a sound engineer turned data scientist, curious about machine learning and artificial intelligence. My professional background is primarily in media production with a focus on audio, IT and communications.",
+      "seconds": 0.4666,
+      "wer": 0.0,
+      "cer": 0.0,
+      "H": 61,
+      "S": 0,
+      "D": 0,
+      "I": 0,
+      "edits": [],
+      "rtf": 0.019845342381067655
+    },
+    {
+      "engine": "openai",
+      "kind": "raw",
+      "model": "gpt-transcribe",
+      "text": "My name is Ivan, and I am excited to have you as part of our learning community. Before we get started, I'd like to tell you a little bit about myself. I'm a sound engineer turned data scientist, curious about machine learning and artificial intelligence. My professional background is primarily in media production, with a focus on audio, IT, and communications.",
+      "seconds": 3.6045,
+      "cached": true,
+      "wer": 0.0,
+      "cer": 0.0,
+      "H": 61,
+      "S": 0,
+      "D": 0,
+      "I": 0,
+      "edits": [],
+      "rtf": 0.15330590787089232
+    },
+    {
+      "engine": "local",
+      "kind": "clean",
+      "model": "openai/whisper-large-v3-turbo",
+      "cached": false,
+      "text": "My name is Ivan and I am excited to have you as part of our learning community. Before we get started, I'd like to tell you a little bit about myself. I'm a sound engineer turned data scientist, curious about machine learning and artificial intelligence. My professional background is primarily in media production with a focus on audio, IT and communications.",
+      "seconds": 0.4615,
+      "wer": 0.0,
+      "cer": 0.0,
+      "H": 61,
+      "S": 0,
+      "D": 0,
+      "I": 0,
+      "edits": [],
+      "rtf": 0.01962843015187039
+    },
+    {
+      "engine": "openai",
+      "kind": "clean",
+      "model": "gpt-transcribe",
+      "text": "My name is Ivan, and I am excited to have you as part of our learning community. Before we get started, I'd like to tell you a little bit about myself. I'm a sound engineer turned data scientist, curious about machine learning and artificial intelligence. My professional background is primarily in media production, with a focus on audio, IT, and communications.",
+      "seconds": 2.8832,
+      "cached": true,
+      "wer": 0.0,
+      "cer": 0.0,
+      "H": 61,
+      "S": 0,
+      "D": 0,
+      "I": 0,
+      "edits": [],
+      "rtf": 0.12262771357285526
+    }
+  ],
+  "findings": [
+    "Whisper 的 WER 从 0.00% 到 0.00%，降噪后不变。",
+    "GPT-Transcribe 的 WER 从 0.00% 到 0.00%，降噪后不变。",
+    "所有已完成组的标准化单词都与参考稿一致。这个样本无法区分它们的词级准确性。"
+  ],
+  "charts": [
+    "audio_analysis.png",
+    "metrics.png"
+  ],
+  "audio": "speech_01.wav",
+  "reference": "speech_01.txt",
+  "local_setup": {
+    "load_s": 6.1262,
+    "device": "cuda:0",
+    "warmup_s": 0.4765
+  },
+  "whisper_revision": "41f01f3fe87f28c78e2fbf8b568835947dd65ed9",
+  "reference_words": 61,
+  "reference_chars": 291,
+  "wavs": {
+    "raw": "speech_01_raw_16k.wav",
+    "clean": "speech_01_deepfilternet_16k.wav"
+  }
+}

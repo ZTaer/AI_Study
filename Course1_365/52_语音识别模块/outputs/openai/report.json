@@ -1,0 +1,45 @@
+{
+  "info": {
+    "sr": 44100,
+    "channels": 1,
+    "bits": 24,
+    "duration": 23.511814058956915
+  },
+  "language": "en",
+  "analysis": {
+    "peak_dbfs": -1.36,
+    "rms_dbfs": -20.47,
+    "frame_p10_dbfs": -30.09
+  },
+  "denoise_time": 1.7487,
+  "timing": {
+    "cached": true
+  },
+  "seconds": 2.8832,
+  "transcript": "My name is Ivan, and I am excited to have you as part of our learning community. Before we get started, I'd like to tell you a little bit about myself. I'm a sound engineer turned data scientist, curious about machine learning and artificial intelligence. My professional background is primarily in media production, with a focus on audio, IT, and communications.",
+  "ref_norm": "my name is ivan and i am excited to have you as part of our learning community before we get started i'd like to tell you a little bit about myself i'm a sound engineer turned data scientist curious about machine learning and artificial intelligence my professional background is primarily in media production with a focus on audio it and communications",
+  "hyp_norm": "my name is ivan and i am excited to have you as part of our learning community before we get started i'd like to tell you a little bit about myself i'm a sound engineer turned data scientist curious about machine learning and artificial intelligence my professional background is primarily in media production with a focus on audio it and communications",
+  "metrics": {
+    "wer": 0.0,
+    "cer": 0.0,
+    "edits": [],
+    "H": 61,
+    "S": 0,
+    "D": 0,
+    "I": 0
+  },
+  "summary": {
+    "模型": "gpt-transcribe",
+    "参考词数": 61,
+    "命中": 61,
+    "替换": 0,
+    "漏词": 0,
+    "多词": 0,
+    "WER": "0.00%",
+    "CER": "0.00%",
+    "转写秒数": 2.8832,
+    "RTF": 0.1226
+  },
+  "recording": "speech_01.wav",
+  "asr_input": "speech_01_deepfilternet_16k.wav"
+}
