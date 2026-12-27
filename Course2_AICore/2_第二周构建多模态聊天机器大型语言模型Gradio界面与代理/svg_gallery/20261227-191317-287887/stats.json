@@ -1,0 +1,144 @@
+{
+  "主题": "一只鹈鹕正在海边骑自行车。鹈鹕有鲜明的长嘴和喉囊，正骑在车座上，蹼足踩着脚踏板。车架和两个车轮结构合理，背景有大海、沙滩和天空",
+  "原始提示词": "请用纯 SVG 源码画一幅原创、构图完整的彩色插画。\n画面主题：一只鹈鹕正在海边骑自行车。鹈鹕有鲜明的长嘴和喉囊，正骑在车座上，蹼足踩着脚踏板。车架和两个车轮结构合理，背景有大海、沙滩和天空。\n请突出主角的轮廓和动作，注意物体间的连接、遮挡、透视和比例。\n构图要有层次，色彩明快协调，有精心设计的细节。不要文字、标志或签名。\n只返回一个完整的 <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"800\" height=\"600\" viewBox=\"0 0 800 600\">...</svg>。\n使用 path、rect、circle、ellipse、polygon、polyline、line、g 和静态渐变等原生图元。\n请把颜色等样式写在元素属性里。禁止脚本、事件、动画、CSS、use、外部资源、图片和 Base64。\n不要 Markdown 代码围栏或解释。",
+  "统计": [
+    {
+      "模型": "GPT",
+      "状态": "通过",
+      "耗时(s)": 20.047,
+      "输入Token": 264,
+      "输出Token": 2790,
+      "费用(USD)": 0.0014214,
+      "SVG字符数": 6010,
+      "重试": 0,
+      "model_id": "openai/gpt-6-luna",
+      "文件": "01.svg",
+      "错误": "",
+      "调用明细": [
+        {
+          "name": "GPT",
+          "model": "openai/gpt-6-luna",
+          "error": "",
+          "seconds": 20.047,
+          "input": 264,
+          "output": 2790,
+          "cost": 0.0014214
+        }
+      ]
+    },
+    {
+      "模型": "Claude",
+      "状态": "通过",
+      "耗时(s)": 36.799,
+      "输入Token": 370,
+      "输出Token": 5367,
+      "费用(USD)": 0.05441,
+      "SVG字符数": 8496,
+      "重试": 0,
+      "model_id": "anthropic/claude-sonnet-5.6",
+      "文件": "02.svg",
+      "错误": "",
+      "调用明细": [
+        {
+          "name": "Claude",
+          "model": "anthropic/claude-sonnet-5.6",
+          "error": "",
+          "seconds": 36.799,
+          "input": 370,
+          "output": 5367,
+          "cost": 0.05441
+        }
+      ]
+    },
+    {
+      "模型": "Gemini",
+      "状态": "通过",
+      "耗时(s)": 40.389,
+      "输入Token": 272,
+      "输出Token": 7317,
+      "费用(USD)": 0.0552855,
+      "SVG字符数": 10543,
+      "重试": 0,
+      "model_id": "google/gemini-4-hydrogen",
+      "文件": "03.svg",
+      "错误": "",
+      "调用明细": [
+        {
+          "name": "Gemini",
+          "model": "google/gemini-4-hydrogen",
+          "error": "",
+          "seconds": 40.389,
+          "input": 272,
+          "output": 7317,
+          "cost": 0.0552855
+        }
+      ]
+    },
+    {
+      "模型": "DeepSeek",
+      "状态": "失败",
+      "耗时(s)": 173.015,
+      "输入Token": 627,
+      "输出Token": 24000,
+      "费用(USD)": 0.03654699,
+      "SVG字符数": 0,
+      "重试": 1,
+      "model_id": "deepseek/deepseek-v4-pro",
+      "文件": "",
+      "错误": "输出被截断，请精简 SVG。",
+      "调用明细": [
+        {
+          "name": "DeepSeek",
+          "model": "deepseek/deepseek-v4-pro",
+          "error": "输出被截断，请精简 SVG。",
+          "seconds": 93.687,
+          "input": 303,
+          "output": 12000,
+          "cost": 0.01835247
+        },
+        {
+          "name": "DeepSeek",
+          "model": "deepseek/deepseek-v4-pro",
+          "error": "输出被截断，请精简 SVG。",
+          "seconds": 79.328,
+          "input": 324,
+          "output": 12000,
+          "cost": 0.01819452
+        }
+      ]
+    },
+    {
+      "模型": "Qwen",
+      "状态": "通过",
+      "耗时(s)": 212.194,
+      "输入Token": 516,
+      "输出Token": 20677,
+      "费用(USD)": 0.089129475,
+      "SVG字符数": 8424,
+      "重试": 1,
+      "model_id": "qwen/qwen4-max",
+      "文件": "05.svg",
+      "错误": "",
+      "调用明细": [
+        {
+          "name": "Qwen",
+          "model": "qwen/qwen4-max",
+          "error": "输出被截断，请精简 SVG。",
+          "seconds": 115.707,
+          "input": 247,
+          "output": 12000,
+          "cost": 0.051651975
+        },
+        {
+          "name": "Qwen",
+          "model": "qwen/qwen4-max",
+          "error": "",
+          "seconds": 96.487,
+          "input": 269,
+          "output": 8677,
+          "cost": 0.0374775
+        }
+      ]
+    }
+  ]
+}

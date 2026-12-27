@@ -1,0 +1,809 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2176" height="676" viewBox="0 0 2176 676" role="img" aria-label="五个文本模型的鹈鹕骑行 SVG 及调用统计"><rect width="2176" height="676" fill="#f6f7f4"/><text x="48" y="63" text-anchor="start" font-size="42" font-weight="700" font-family="Microsoft YaHei, sans-serif" fill="#142f3c">海边骑车的鹈鹕</text><text x="49" y="104" text-anchor="start" font-size="22" font-weight="400" font-family="Microsoft YaHei, sans-serif" fill="#446372">同一份提示词　 /　 五个文本模型　 /　 800 × 600 原生 SVG</text><text x="2128" y="65" text-anchor="end" font-size="25" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#146961">8 次请求　 ·　 5 份有效作品　 ·　 $0.283559</text><text x="2128" y="103" text-anchor="end" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif" fill="#446372">费用与耗时包含重试和补跑</text><text x="48" y="160" text-anchor="start" font-size="20" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#10766b">01</text><text x="95" y="160" text-anchor="start" font-size="29" font-weight="700" font-family="Microsoft YaHei, sans-serif" fill="#142f3c">GPT</text><text x="448" y="160" text-anchor="end" font-size="19" font-weight="400" font-family="Microsoft YaHei, sans-serif" fill="#446372">首次通过</text><defs><clipPath id="bound0"><rect width="800" height="600"/></clipPath></defs><g transform="translate(48,182) scale(.5)" clip-path="url(#bound0)"><defs xmlns="http://www.w3.org/2000/svg">
+    <linearGradient id="m0_sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#79d9f2" />
+      <stop offset="1" stop-color="#d5f5ef" />
+    </linearGradient>
+    <linearGradient id="m0_sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#27b8c7" />
+      <stop offset="1" stop-color="#087c9e" />
+    </linearGradient>
+    <linearGradient id="m0_sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe4a1" />
+      <stop offset="1" stop-color="#f7bd71" />
+    </linearGradient>
+    <linearGradient id="m0_feather" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffef3" />
+      <stop offset="1" stop-color="#dce9e3" />
+    </linearGradient>
+    <linearGradient id="m0_bill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb84f" />
+      <stop offset="1" stop-color="#f17a42" />
+    </linearGradient>
+  </defs>
+
+  <rect xmlns="http://www.w3.org/2000/svg" width="800" height="600" fill="url(#m0_sky)" />
+  <circle xmlns="http://www.w3.org/2000/svg" cx="665" cy="103" r="47" fill="#fff1a9" opacity=".92" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M0 262 Q155 246 310 262 T620 259 T800 252 L800 446 L0 446Z" fill="url(#m0_sea)" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M0 294 Q102 281 204 294 T408 294 T612 290 T800 292" fill="none" stroke="#a5eff0" stroke-width="5" opacity=".8" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M0 335 Q95 323 190 335 T380 335 T570 331 T800 334" fill="none" stroke="#7be0e5" stroke-width="3" opacity=".7" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M0 383 Q110 371 220 383 T440 382 T660 379 T800 383" fill="none" stroke="#b4f0e8" stroke-width="4" opacity=".65" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M0 423 Q164 407 324 423 T640 421 T800 418 L800 600 L0 600Z" fill="url(#m0_sand)" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M0 428 Q130 411 258 427 T514 428 T800 421" fill="none" stroke="#fff0c6" stroke-width="7" opacity=".9" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M75 485 q32 -12 63 0 M660 468 q24 -10 48 0 M116 548 q41 -11 78 0 M620 537 q37 -10 70 0" fill="none" stroke="#e9a85e" stroke-width="3" opacity=".55" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M95 419 q-12 -28 1 -43 q15 18 3 43 M104 418 q2 -31 22 -39 q4 24 -17 42 M92 420 q-19 -22 -37 -16 q13 22 36 23" fill="#56a66d" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M88 422 Q94 405 100 392" fill="none" stroke="#43895f" stroke-width="4" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M724 425 q-8 -22 4 -34 q13 15 4 34 M731 425 q5 -24 21 -29 q2 19 -17 32" fill="#6bb477" />
+
+  <g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#eaf8f2" stroke-width="3" opacity=".65">
+    <circle cx="245" cy="505" r="71" />
+    <circle cx="570" cy="505" r="71" />
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#294d61" stroke-width="5">
+    <circle cx="245" cy="505" r="69" />
+    <circle cx="570" cy="505" r="69" />
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" stroke="#88a7a9" stroke-width="2">
+    <line x1="245" y1="436" x2="245" y2="574" /><line x1="176" y1="505" x2="314" y2="505" />
+    <line x1="196" y1="456" x2="294" y2="554" /><line x1="196" y1="554" x2="294" y2="456" />
+    <line x1="570" y1="436" x2="570" y2="574" /><line x1="501" y1="505" x2="639" y2="505" />
+    <line x1="521" y1="456" x2="619" y2="554" /><line x1="521" y1="554" x2="619" y2="456" />
+  </g>
+
+  <g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#e65342" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M245 505 L383 402 L420 500 L245 505" />
+    <path d="M383 402 L504 405 L420 500" />
+    <path d="M504 405 L570 505" />
+    <path d="M504 405 L519 385" />
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#273e50" stroke-width="7" stroke-linecap="round">
+    <path d="M365 390 L401 390" />
+    <path d="M510 383 L531 383 L537 397" />
+    <path d="M381 390 L383 402" />
+  </g>
+  <circle xmlns="http://www.w3.org/2000/svg" cx="420" cy="500" r="10" fill="#263e50" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M420 500 L448 478 M420 500 L394 521" fill="none" stroke="#263e50" stroke-width="6" stroke-linecap="round" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M442 476 L462 476 M386 524 L405 524" fill="none" stroke="#263e50" stroke-width="6" stroke-linecap="round" />
+  <circle xmlns="http://www.w3.org/2000/svg" cx="245" cy="505" r="8" fill="#263e50" />
+  <circle xmlns="http://www.w3.org/2000/svg" cx="570" cy="505" r="8" fill="#263e50" />
+
+  <ellipse xmlns="http://www.w3.org/2000/svg" cx="403" cy="349" rx="75" ry="46" transform="rotate(-9 403 349)" fill="url(#m0_feather)" stroke="#789397" stroke-width="3" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M447 340 Q488 326 500 346 Q484 367 449 374" fill="#d2e5df" stroke="#789397" stroke-width="3" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M348 349 Q368 320 413 320 Q447 324 457 347 Q430 339 408 354 Q382 371 350 363Z" fill="#fffdf1" stroke="#91a5a1" stroke-width="2" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M360 359 Q389 373 423 356" fill="none" stroke="#bacdc5" stroke-width="3" />
+
+  <path xmlns="http://www.w3.org/2000/svg" d="M374 342 Q356 312 370 283 Q384 256 373 231 Q365 211 382 193" fill="none" stroke="#718e90" stroke-width="39" stroke-linecap="round" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M373 340 Q360 312 377 283 Q391 257 378 231 Q370 211 388 194" fill="none" stroke="url(#m0_feather)" stroke-width="32" stroke-linecap="round" />
+  <ellipse xmlns="http://www.w3.org/2000/svg" cx="391" cy="187" rx="28" ry="25" fill="url(#m0_feather)" stroke="#718e90" stroke-width="3" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M405 189 Q448 176 506 190 Q470 202 417 204Z" fill="url(#m0_bill)" stroke="#bb603d" stroke-width="3" stroke-linejoin="round" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M414 200 Q437 230 476 221 Q458 209 417 195Z" fill="#f28b55" stroke="#bf6044" stroke-width="3" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M414 197 Q446 202 481 195" fill="none" stroke="#d56f43" stroke-width="2" />
+  <circle xmlns="http://www.w3.org/2000/svg" cx="398" cy="182" r="3.6" fill="#263a40" />
+  <circle xmlns="http://www.w3.org/2000/svg" cx="399" cy="181" r="1" fill="#fff" />
+
+  <path xmlns="http://www.w3.org/2000/svg" d="M370 373 Q375 399 393 424 L401 477" fill="none" stroke="#df7a3e" stroke-width="9" stroke-linecap="round" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M423 374 Q438 400 440 427 L449 455" fill="none" stroke="#df7a3e" stroke-width="9" stroke-linecap="round" />
+  <circle xmlns="http://www.w3.org/2000/svg" cx="401" cy="477" r="6" fill="#c55e36" />
+  <circle xmlns="http://www.w3.org/2000/svg" cx="449" cy="455" r="6" fill="#c55e36" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M401 477 Q420 469 438 480 L454 482 Q459 484 454 489 L436 492 Q422 488 409 488 L393 484 Q390 480 401 477Z" fill="#ed8a45" stroke="#b95e39" stroke-width="2" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M449 455 Q461 449 474 455 L485 457 Q490 461 484 464 L469 467 Q459 463 447 465 L438 461Z" fill="#ed8a45" stroke="#b95e39" stroke-width="2" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M406 480 L409 488 M418 477 L420 489 M431 479 L432 490 M455 454 L457 464 M466 454 L467 465 M477 456 L477 463" stroke="#ffd08a" stroke-width="2" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M355 337 Q366 330 378 334" fill="none" stroke="#d6e4dc" stroke-width="3" opacity=".8" />
+</g><text x="48" y="520" text-anchor="start" font-size="19" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#142f3c">openai/gpt-6-luna</text><text x="48" y="565" text-anchor="start" font-size="25" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#146961">20.05 秒</text><text x="448" y="565" text-anchor="end" font-size="25" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#146961">$0.001421</text><text x="48" y="606" text-anchor="start" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif" fill="#446372">Token　输入 264　/　输出 2,790</text><text x="48" y="640" text-anchor="start" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif" fill="#446372">SVG　6,010 字符</text><text x="468" y="160" text-anchor="start" font-size="20" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#10766b">02</text><text x="515" y="160" text-anchor="start" font-size="29" font-weight="700" font-family="Microsoft YaHei, sans-serif" fill="#142f3c">Claude</text><text x="868" y="160" text-anchor="end" font-size="19" font-weight="400" font-family="Microsoft YaHei, sans-serif" fill="#446372">首次通过</text><defs><clipPath id="bound1"><rect width="800" height="600"/></clipPath></defs><g transform="translate(468,182) scale(.5)" clip-path="url(#bound1)"><defs xmlns="http://www.w3.org/2000/svg">
+<linearGradient id="m1_sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fb3e8" /><stop offset="0.7" stop-color="#bfe8f5" /><stop offset="1" stop-color="#ffe9c4" /></linearGradient>
+<linearGradient id="m1_sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1479a8" /><stop offset="1" stop-color="#4ed0c8" /></linearGradient>
+<linearGradient id="m1_sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7dca0" /><stop offset="1" stop-color="#e7b56c" /></linearGradient>
+<linearGradient id="m1_body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" /><stop offset="1" stop-color="#d5dfea" /></linearGradient>
+<linearGradient id="m1_pouch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb23e" /><stop offset="1" stop-color="#f47b3a" /></linearGradient>
+</defs>
+
+<rect xmlns="http://www.w3.org/2000/svg" width="800" height="320" fill="url(#m1_sky)" />
+<circle xmlns="http://www.w3.org/2000/svg" cx="680" cy="90" r="62" fill="#fff3b0" opacity="0.5" />
+<circle xmlns="http://www.w3.org/2000/svg" cx="680" cy="90" r="42" fill="#ffd84d" />
+<g xmlns="http://www.w3.org/2000/svg" fill="#ffffff" opacity="0.9">
+<path d="M60 110Q65 80 100 88Q120 52 160 76Q195 70 200 100Q230 102 232 118H50Q48 110 60 110Z" />
+<path d="M330 75Q340 52 365 62Q385 38 410 62Q440 58 445 82H322Z" />
+<path d="M560 195Q575 175 598 184Q620 160 645 183Q675 180 682 201H552Z" opacity="0.7" />
+</g>
+<g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#34566b" stroke-width="3" stroke-linecap="round">
+<path d="M250 160q12-12 22 0q10-12 22 0" /><path d="M200 195q8-8 15 0q7-8 15 0" />
+</g>
+
+<rect xmlns="http://www.w3.org/2000/svg" y="290" width="800" height="150" fill="url(#m1_sea)" />
+<path xmlns="http://www.w3.org/2000/svg" d="M0 291Q60 260 130 278Q170 283 200 291Z" fill="#5b9b86" />
+<path xmlns="http://www.w3.org/2000/svg" d="M710 290L716 248H732L738 290Z" fill="#fff8ee" />
+<path xmlns="http://www.w3.org/2000/svg" d="M713 269H735L736 279H712Z" fill="#e65a4f" />
+<path xmlns="http://www.w3.org/2000/svg" d="M713 249L724 236L735 249Z" fill="#c9403c" />
+<path xmlns="http://www.w3.org/2000/svg" d="M685 292Q720 278 770 292Z" fill="#6b7f78" />
+<path xmlns="http://www.w3.org/2000/svg" d="M610 325L648 325L638 337H620Z" fill="#c9403c" />
+<path xmlns="http://www.w3.org/2000/svg" d="M630 322V278L655 318Z" fill="#ffffff" />
+<path xmlns="http://www.w3.org/2000/svg" d="M627 322V290L608 320Z" fill="#ffe2a8" />
+<g xmlns="http://www.w3.org/2000/svg" stroke="#bff3ef" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.8">
+<path d="M30 320h50M160 345h80M520 312h40M690 355h70M60 375h60M560 370h55M270 310h40" />
+</g>
+
+<path xmlns="http://www.w3.org/2000/svg" d="M0 408Q130 380 280 405T560 402T800 390V600H0Z" fill="#ffffff" />
+<path xmlns="http://www.w3.org/2000/svg" d="M0 420Q130 392 280 417T560 414T800 402V600H0Z" fill="url(#m1_sand)" />
+<path xmlns="http://www.w3.org/2000/svg" d="M0 535Q380 515 800 540V585Q400 565 0 590Z" fill="#d9a562" opacity="0.6" />
+<g xmlns="http://www.w3.org/2000/svg" fill="#b98549"><circle cx="70" cy="470" r="3" /><circle cx="140" cy="575" r="4" /><circle cx="220" cy="448" r="2" /><circle cx="470" cy="585" r="3" /><circle cx="660" cy="465" r="3" /><circle cx="735" cy="570" r="4" /><circle cx="610" cy="520" r="2" /></g>
+<path xmlns="http://www.w3.org/2000/svg" d="M82 540Q100 505 120 540Q101 551 82 540Z" fill="#ff9e8a" stroke="#c96a5d" stroke-width="2" />
+<path xmlns="http://www.w3.org/2000/svg" d="M100 544V520M100 544L89 526M100 544L112 526" stroke="#c96a5d" stroke-width="2" fill="none" />
+<path xmlns="http://www.w3.org/2000/svg" d="M695 505l8 17l19 2l-14 13l4 19l-17-10l-17 10l4-19l-14-13l19-2Z" fill="#f4764f" />
+
+<ellipse xmlns="http://www.w3.org/2000/svg" cx="400" cy="558" rx="240" ry="15" fill="#a8733f" opacity="0.35" />
+<g xmlns="http://www.w3.org/2000/svg" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.85"><path d="M70 300h90M45 340h120M90 380h75M100 470h60" /></g>
+
+
+<path xmlns="http://www.w3.org/2000/svg" d="M345 335L415 385L362 433" fill="none" stroke="#c9692a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+<path xmlns="http://www.w3.org/2000/svg" d="M385 475L360 440" stroke="#4a5560" stroke-width="9" stroke-linecap="round" />
+<rect xmlns="http://www.w3.org/2000/svg" x="342" y="437" width="38" height="9" rx="4" fill="#343c46" />
+<path xmlns="http://www.w3.org/2000/svg" d="M350 428Q368 425 392 438L378 437L372 442L364 436L350 438Z" fill="#d9762d" />
+
+
+<g xmlns="http://www.w3.org/2000/svg" fill="none">
+<g stroke="#27333f" stroke-width="13"><circle cx="260" cy="470" r="82" /><circle cx="545" cy="470" r="82" /></g>
+<g stroke="#e8eef2" stroke-width="5"><circle cx="260" cy="470" r="72" /><circle cx="545" cy="470" r="72" /></g>
+<g stroke="#7d8d99" stroke-width="2">
+<path d="M188 470H332M260 398V542M209 419L311 521M311 419L209 521M232 403L288 537M193 442L327 498M193 498L327 442M232 537L288 403" />
+<path d="M473 470H617M545 398V542M494 419L596 521M596 419L494 521M517 403L573 537M478 442L612 498M478 498L612 442M517 537L573 403" />
+</g>
+</g>
+
+
+<g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#a92f38" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+<path d="M260 470L385 475L350 372L260 470M354 383L493 365L385 475M490 350L502 395Q515 440 545 470" />
+</g>
+<g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#ef5350" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M260 470L385 475L350 372L260 470M354 383L493 365L385 475M490 350L502 395Q515 440 545 470" />
+</g>
+<path xmlns="http://www.w3.org/2000/svg" d="M490 352L480 322Q500 310 510 325" fill="none" stroke="#34414d" stroke-width="8" stroke-linecap="round" />
+<path xmlns="http://www.w3.org/2000/svg" d="M350 375L345 355" stroke="#34414d" stroke-width="8" />
+<path xmlns="http://www.w3.org/2000/svg" d="M312 349Q340 340 378 355Q365 368 345 362Q320 362 312 349Z" fill="#5a352b" />
+<path xmlns="http://www.w3.org/2000/svg" d="M260 459L385 450M260 481L385 500" stroke="#46515b" stroke-width="4" />
+<circle xmlns="http://www.w3.org/2000/svg" cx="385" cy="475" r="26" fill="#cbd3da" stroke="#46515b" stroke-width="5" stroke-dasharray="5 3" />
+<circle xmlns="http://www.w3.org/2000/svg" cx="385" cy="475" r="11" fill="#ef5350" />
+<g xmlns="http://www.w3.org/2000/svg" fill="#e8eef2" stroke="#34414d" stroke-width="4"><circle cx="260" cy="470" r="10" /><circle cx="545" cy="470" r="10" /></g>
+<path xmlns="http://www.w3.org/2000/svg" d="M205 405Q260 357 318 410" fill="none" stroke="#ef5350" stroke-width="9" stroke-linecap="round" />
+
+
+<path xmlns="http://www.w3.org/2000/svg" d="M290 282L212 260L237 287L207 295L245 307L225 325L300 330Z" fill="#e4ebf2" stroke="#34495e" stroke-width="3" stroke-linejoin="round" />
+<path xmlns="http://www.w3.org/2000/svg" d="M265 300C270 250 335 235 390 250C440 265 440 320 405 342C375 363 305 360 280 335C270 325 264 314 265 300Z" fill="url(#m1_body)" stroke="#34495e" stroke-width="3" />
+
+
+<path xmlns="http://www.w3.org/2000/svg" d="M392 290C465 270 395 205 450 178" fill="none" stroke="#34495e" stroke-width="46" stroke-linecap="round" />
+<path xmlns="http://www.w3.org/2000/svg" d="M392 290C465 270 395 205 450 178" fill="none" stroke="#ffffff" stroke-width="40" stroke-linecap="round" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M410 242Q360 220 320 239Q295 250 270 231Q285 269 325 260Q365 243 408 261Z" fill="#e94f64" stroke="#a92f45" stroke-width="2" />
+<path xmlns="http://www.w3.org/2000/svg" d="M404 238Q425 253 448 248L445 266Q420 270 402 257Z" fill="#ff6b78" stroke="#a92f45" stroke-width="2" />
+
+
+<path xmlns="http://www.w3.org/2000/svg" d="M435 153Q415 133 401 137Q418 147 423 164Q408 159 398 167Q416 170 428 182Z" fill="#fff4bd" stroke="#34495e" stroke-width="2" />
+<circle xmlns="http://www.w3.org/2000/svg" cx="454" cy="174" r="32" fill="#ffffff" stroke="#34495e" stroke-width="3" />
+<path xmlns="http://www.w3.org/2000/svg" d="M430 158Q450 137 476 154Q456 153 440 172Z" fill="#ffe88a" />
+<path xmlns="http://www.w3.org/2000/svg" d="M474 180C540 196 590 214 629 225C600 270 525 278 492 236Q475 211 464 195Z" fill="url(#m1_pouch)" stroke="#a95028" stroke-width="3" stroke-linejoin="round" />
+<path xmlns="http://www.w3.org/2000/svg" d="M492 204Q520 245 560 251M515 204Q545 235 585 239" fill="none" stroke="#d9682f" stroke-width="2" />
+<path xmlns="http://www.w3.org/2000/svg" d="M473 157Q494 160 629 214Q645 224 634 237Q632 225 621 225Q545 205 473 186Z" fill="#ffd45a" stroke="#a95028" stroke-width="3" stroke-linejoin="round" />
+<path xmlns="http://www.w3.org/2000/svg" d="M480 171Q550 190 627 219" fill="none" stroke="#e58a2f" stroke-width="3" />
+<circle xmlns="http://www.w3.org/2000/svg" cx="461" cy="167" r="11" fill="#ffd45a" />
+<circle xmlns="http://www.w3.org/2000/svg" cx="463" cy="167" r="6" fill="#1d2b38" />
+<circle xmlns="http://www.w3.org/2000/svg" cx="465" cy="165" r="2" fill="#ffffff" />
+<path xmlns="http://www.w3.org/2000/svg" d="M449 153Q461 147 473 155" fill="none" stroke="#34495e" stroke-width="3" stroke-linecap="round" />
+
+
+<path xmlns="http://www.w3.org/2000/svg" d="M385 475L411 510" stroke="#34414d" stroke-width="10" stroke-linecap="round" />
+<path xmlns="http://www.w3.org/2000/svg" d="M342 338L447 405L408 499" fill="none" stroke="#b95a22" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" />
+<path xmlns="http://www.w3.org/2000/svg" d="M342 338L447 405L408 499" fill="none" stroke="#ff9d37" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+<ellipse xmlns="http://www.w3.org/2000/svg" cx="348" cy="337" rx="25" ry="19" fill="#e9eff5" />
+<rect xmlns="http://www.w3.org/2000/svg" x="387" y="509" width="50" height="11" rx="5" fill="#27333f" />
+<path xmlns="http://www.w3.org/2000/svg" d="M399 494Q422 491 453 509Q441 506 436 514Q428 506 420 512Q410 506 395 510Q392 499 399 494Z" fill="#ff9d37" stroke="#b95a22" stroke-width="3" stroke-linejoin="round" />
+<path xmlns="http://www.w3.org/2000/svg" d="M406 500L436 511M405 501L419 509" stroke="#b95a22" stroke-width="2" />
+
+
+<path xmlns="http://www.w3.org/2000/svg" d="M309 278C339 249 388 262 415 290Q442 315 478 312Q498 309 501 321Q490 324 497 332Q482 329 481 338Q470 329 458 336C423 345 402 326 383 325Q343 330 309 278Z" fill="#f4f7fa" stroke="#34495e" stroke-width="3" stroke-linejoin="round" />
+<path xmlns="http://www.w3.org/2000/svg" d="M330 290Q365 315 399 307M346 281Q379 300 405 297M397 319Q430 332 456 325" fill="none" stroke="#8fa4b8" stroke-width="3" stroke-linecap="round" />
+<path xmlns="http://www.w3.org/2000/svg" d="M438 326L481 338L466 325L497 332L479 320L501 321Q490 308 468 314Z" fill="#657a90" />
+</g><text x="468" y="520" text-anchor="start" font-size="19" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#142f3c">anthropic/claude-sonnet-5.6</text><text x="468" y="565" text-anchor="start" font-size="25" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#146961">36.80 秒</text><text x="868" y="565" text-anchor="end" font-size="25" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#146961">$0.054410</text><text x="468" y="606" text-anchor="start" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif" fill="#446372">Token　输入 370　/　输出 5,367</text><text x="468" y="640" text-anchor="start" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif" fill="#446372">SVG　8,496 字符</text><text x="888" y="160" text-anchor="start" font-size="20" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#10766b">03</text><text x="935" y="160" text-anchor="start" font-size="29" font-weight="700" font-family="Microsoft YaHei, sans-serif" fill="#142f3c">Gemini</text><text x="1288" y="160" text-anchor="end" font-size="19" font-weight="400" font-family="Microsoft YaHei, sans-serif" fill="#446372">首次通过</text><defs><clipPath id="bound2"><rect width="800" height="600"/></clipPath></defs><g transform="translate(888,182) scale(.5)" clip-path="url(#bound2)"><defs xmlns="http://www.w3.org/2000/svg">
+    <linearGradient id="m2_skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4FA8E8" />
+      <stop offset="65%" stop-color="#8FD3F4" />
+      <stop offset="100%" stop-color="#D6F2FF" />
+    </linearGradient>
+    <radialGradient id="m2_sunGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF7B2" />
+      <stop offset="55%" stop-color="#FFD84D" />
+      <stop offset="100%" stop-color="#FFB326" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="m2_seaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A75B8" />
+      <stop offset="50%" stop-color="#289DD2" />
+      <stop offset="100%" stop-color="#5AC8D8" />
+    </linearGradient>
+    <linearGradient id="m2_sandGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7DFA8" />
+      <stop offset="40%" stop-color="#F2CE85" />
+      <stop offset="100%" stop-color="#E5B763" />
+    </linearGradient>
+    <linearGradient id="m2_beakGrad" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#FFB833" />
+      <stop offset="85%" stop-color="#FF9914" />
+      <stop offset="100%" stop-color="#E85D22" />
+    </linearGradient>
+    <linearGradient id="m2_pouchGrad" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#FFD07B" />
+      <stop offset="60%" stop-color="#FFA94D" />
+      <stop offset="100%" stop-color="#F07B3F" />
+    </linearGradient>
+    <linearGradient id="m2_bodyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="70%" stop-color="#F4F6F9" />
+      <stop offset="100%" stop-color="#DCE3EC" />
+    </linearGradient>
+    <linearGradient id="m2_frameGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E84A5F" />
+      <stop offset="100%" stop-color="#C02942" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect xmlns="http://www.w3.org/2000/svg" x="0" y="0" width="800" height="340" fill="url(#m2_skyGrad)" />
+
+  
+  <circle xmlns="http://www.w3.org/2000/svg" cx="130" cy="105" r="75" fill="url(#m2_sunGrad)" />
+  <circle xmlns="http://www.w3.org/2000/svg" cx="130" cy="105" r="36" fill="#FFF394" />
+
+  
+  <g xmlns="http://www.w3.org/2000/svg" fill="#FFFFFF" opacity="0.9">
+    <path d="M220,120 Q235,95 265,100 Q285,80 315,95 Q340,95 345,115 Q365,120 355,135 L215,135 Q205,125 220,120 Z" />
+    <path d="M510,85 Q525,60 555,68 Q578,48 610,65 Q635,68 640,88 Q655,95 645,108 L500,108 Q490,95 510,85 Z" />
+    <path d="M640,165 Q650,148 672,152 Q688,138 710,150 Q728,152 730,168 L632,168 Q625,160 640,165 Z" opacity="0.75" />
+  </g>
+
+  
+  <g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#3B6E8C" stroke-width="2" stroke-linecap="round">
+    <path d="M440,150 Q448,142 455,150 Q462,142 470,150" />
+    <path d="M475,172 Q481,166 486,172 Q491,166 497,172" />
+    <path d="M680,115 Q686,109 692,115 Q698,109 704,115" />
+  </g>
+
+  
+  <rect xmlns="http://www.w3.org/2000/svg" x="0" y="320" width="800" height="105" fill="url(#m2_seaGrad)" />
+  
+  <g xmlns="http://www.w3.org/2000/svg" stroke="#8CE0EE" stroke-width="2" stroke-linecap="round" opacity="0.6">
+    <line x1="50" y1="342" x2="130" y2="342" />
+    <line x1="210" y1="355" x2="310" y2="355" />
+    <line x1="480" y1="348" x2="590" y2="348" />
+    <line x1="650" y1="365" x2="740" y2="365" />
+    <line x1="120" y1="378" x2="195" y2="378" />
+    <line x1="560" y1="382" x2="640" y2="382" />
+  </g>
+
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M0,412 Q200,398 420,415 Q630,430 800,408 L800,600 L0,600 Z" fill="url(#m2_sandGrad)" />
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M0,412 Q200,398 420,415 Q630,430 800,408" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.85" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M30,418 Q180,407 360,420" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.5" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M480,423 Q640,433 780,416" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.5" />
+
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M60,540 Q180,525 320,545" fill="none" stroke="#D9A752" stroke-width="2" opacity="0.5" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M480,555 Q620,540 750,560" fill="none" stroke="#D9A752" stroke-width="2" opacity="0.5" />
+  
+  <g xmlns="http://www.w3.org/2000/svg" transform="translate(135, 515)">
+    <path d="M0,0 Q-12,-14 -4,-20 Q0,-22 4,-20 Q12,-14 0,0 Z" fill="#FFF0F5" stroke="#D89CA8" stroke-width="1.5" />
+    <line x1="0" y1="-2" x2="-4" y2="-16" stroke="#D89CA8" stroke-width="1" />
+    <line x1="0" y1="-2" x2="0" y2="-18" stroke="#D89CA8" stroke-width="1" />
+    <line x1="0" y1="-2" x2="4" y2="-16" stroke="#D89CA8" stroke-width="1" />
+  </g>
+  
+  <polygon xmlns="http://www.w3.org/2000/svg" points="650,515 655,526 667,527 658,535 661,547 650,540 639,547 642,535 633,527 645,526" fill="#FF7B54" stroke="#D95338" stroke-width="1.5" />
+
+  
+  <ellipse xmlns="http://www.w3.org/2000/svg" cx="400" cy="508" rx="165" ry="14" fill="#B88B44" opacity="0.45" />
+
+  
+  <g xmlns="http://www.w3.org/2000/svg">
+    <line x1="385" y1="440" x2="355" y2="415" stroke="#555C66" stroke-width="5" stroke-linecap="round" />
+    <rect x="343" y="410" width="24" height="8" rx="3" fill="#2C3038" />
+    
+    <path d="M352,335 L350,378 L355,412" fill="none" stroke="#E88B23" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <path d="M348,412 L366,412 L362,404 L346,408 Z" fill="#E88B23" stroke="#C96F12" stroke-width="1.5" />
+  </g>
+
+  
+  <g xmlns="http://www.w3.org/2000/svg" transform="translate(270, 440)">
+    <circle cx="0" cy="0" r="64" fill="none" stroke="#2B2E33" stroke-width="10" />
+    <circle cx="0" cy="0" r="57" fill="none" stroke="#D8DEE6" stroke-width="4" />
+    <g stroke="#9AA5B1" stroke-width="1.5">
+      <line x1="0" y1="-55" x2="0" y2="55" />
+      <line x1="-55" y1="0" x2="55" y2="0" />
+      <line x1="-39" y1="-39" x2="39" y2="39" />
+      <line x1="-39" y1="39" x2="39" y2="-39" />
+      <line x1="-21" y1="-51" x2="21" y2="51" />
+      <line x1="-51" y1="21" x2="51" y2="-21" />
+      <line x1="21" y1="-51" x2="-21" y2="51" />
+      <line x1="-51" y1="-21" x2="51" y2="21" />
+    </g>
+    <circle cx="0" cy="0" r="8" fill="#555C66" />
+    <circle cx="0" cy="0" r="4" fill="#D8DEE6" />
+  </g>
+
+  
+  <g xmlns="http://www.w3.org/2000/svg" transform="translate(530, 440)">
+    <circle cx="0" cy="0" r="64" fill="none" stroke="#2B2E33" stroke-width="10" />
+    <circle cx="0" cy="0" r="57" fill="none" stroke="#D8DEE6" stroke-width="4" />
+    <g stroke="#9AA5B1" stroke-width="1.5">
+      <line x1="0" y1="-55" x2="0" y2="55" />
+      <line x1="-55" y1="0" x2="55" y2="0" />
+      <line x1="-39" y1="-39" x2="39" y2="39" />
+      <line x1="-39" y1="39" x2="39" y2="-39" />
+      <line x1="-21" y1="-51" x2="21" y2="51" />
+      <line x1="-51" y1="21" x2="51" y2="-21" />
+      <line x1="21" y1="-51" x2="-21" y2="51" />
+      <line x1="-51" y1="-21" x2="51" y2="21" />
+    </g>
+    <circle cx="0" cy="0" r="8" fill="#555C66" />
+    <circle cx="0" cy="0" r="4" fill="#D8DEE6" />
+  </g>
+
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M270,432 L385,422 A18,18 0 0,1 385,458 L270,448 Z" fill="none" stroke="#4A5058" stroke-width="3" stroke-dasharray="4 3" />
+
+  
+  <g xmlns="http://www.w3.org/2000/svg" stroke-linecap="round" stroke-linejoin="round">
+    
+    <line x1="385" y1="440" x2="270" y2="440" stroke="url(#m2_frameGrad)" stroke-width="7" />
+    <line x1="350" y1="355" x2="270" y2="440" stroke="url(#m2_frameGrad)" stroke-width="6" />
+    
+    <line x1="385" y1="440" x2="350" y2="355" stroke="url(#m2_frameGrad)" stroke-width="8" />
+    <line x1="350" y1="355" x2="490" y2="340" stroke="url(#m2_frameGrad)" stroke-width="8" />
+    <line x1="385" y1="440" x2="500" y2="365" stroke="url(#m2_frameGrad)" stroke-width="9" />
+    
+    <line x1="487" y1="332" x2="502" y2="368" stroke="url(#m2_frameGrad)" stroke-width="10" />
+    <line x1="500" y1="365" x2="530" y2="440" stroke="url(#m2_frameGrad)" stroke-width="7" />
+    
+    <line x1="350" y1="355" x2="345" y2="340" stroke="#A0AAB5" stroke-width="5" />
+    <path d="M322,338 Q345,332 372,338 Q376,345 362,347 L328,346 Q318,344 322,338 Z" fill="#3B2F2F" />
+    
+    <path d="M487,332 L478,308 Q473,298 460,302" fill="none" stroke="#A0AAB5" stroke-width="5" />
+    <rect x="450" y="298" width="18" height="8" rx="4" fill="#3B2F2F" transform="rotate(-12 459 302)" />
+  </g>
+
+  
+  <circle xmlns="http://www.w3.org/2000/svg" cx="385" cy="440" r="18" fill="#D8DEE6" stroke="#555C66" stroke-width="3" />
+  <circle xmlns="http://www.w3.org/2000/svg" cx="385" cy="440" r="6" fill="#555C66" />
+
+  
+  <g xmlns="http://www.w3.org/2000/svg">
+    
+    <path d="M300,308 L272,295 L285,312 L268,315 L292,324 Z" fill="#E3E8EF" stroke="#B8C2CC" stroke-width="1.5" />
+
+    
+    <path d="M300,312 Q290,260 345,250 Q400,245 408,292 Q412,336 355,340 Q312,340 300,312 Z" fill="url(#m2_bodyGrad)" stroke="#C8D1DC" stroke-width="2" />
+
+    
+    <path d="M368,262 Q385,220 395,185 Q405,155 425,165 Q435,175 426,195 Q412,230 398,275 Z" fill="url(#m2_bodyGrad)" stroke="#C8D1DC" stroke-width="2" />
+
+    
+    <path d="M396,178 Q392,150 416,148 Q436,148 440,172 Q438,190 418,190 Z" fill="#FFFFFF" stroke="#C8D1DC" stroke-width="2" />
+    <path d="M402,152 Q388,142 396,138 Q406,142 410,149" fill="#FFFFFF" stroke="#C8D1DC" stroke-width="1.5" />
+
+    
+    <circle cx="422" cy="166" r="5" fill="#1F242B" />
+    <circle cx="424" cy="164" r="1.8" fill="#FFFFFF" />
+
+    
+    <path d="M432,178 Q490,185 552,188 Q535,228 485,226 Q442,224 428,195 Z" fill="url(#m2_pouchGrad)" stroke="#D96B27" stroke-width="2" />
+    
+    <path d="M450,192 Q480,208 515,202" fill="none" stroke="#E07B39" stroke-width="1.5" opacity="0.6" />
+
+    
+    <path d="M434,164 Q495,168 560,183 Q568,186 562,193 Q556,195 550,190 Q490,183 432,178 Z" fill="url(#m2_beakGrad)" stroke="#C9581A" stroke-width="2" />
+    
+    <line x1="448" y1="170" x2="535" y2="181" stroke="#D96B27" stroke-width="1.5" opacity="0.7" />
+  </g>
+
+  
+  <g xmlns="http://www.w3.org/2000/svg">
+    
+    <line x1="385" y1="440" x2="415" y2="465" stroke="#555C66" stroke-width="6" stroke-linecap="round" />
+    
+    <path d="M362,335 L392,395 L412,458" fill="none" stroke="#FF9F2E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <path d="M402,458 L428,464 L424,452 L404,448 Z" fill="#FF9F2E" stroke="#D97814" stroke-width="1.5" />
+    
+    <rect x="403" y="460" width="26" height="8" rx="3" fill="#2C3038" />
+  </g>
+
+  
+  <g xmlns="http://www.w3.org/2000/svg">
+    <path d="M342,272 Q382,258 422,282 Q450,295 462,302 Q455,314 435,312 Q395,308 352,298 Q335,288 342,272 Z" fill="#F4F6F9" stroke="#B8C2CC" stroke-width="2" />
+    
+    <path d="M415,288 Q438,298 456,304" fill="none" stroke="#C8D1DC" stroke-width="2" />
+    <path d="M405,296 Q430,304 448,309" fill="none" stroke="#C8D1DC" stroke-width="2" />
+  </g>
+</g><text x="888" y="520" text-anchor="start" font-size="19" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#142f3c">google/gemini-4-hydrogen</text><text x="888" y="565" text-anchor="start" font-size="25" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#146961">40.39 秒</text><text x="1288" y="565" text-anchor="end" font-size="25" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#146961">$0.055286</text><text x="888" y="606" text-anchor="start" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif" fill="#446372">Token　输入 272　/　输出 7,317</text><text x="888" y="640" text-anchor="start" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif" fill="#446372">SVG　10,543 字符</text><text x="1308" y="160" text-anchor="start" font-size="20" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#10766b">04</text><text x="1355" y="160" text-anchor="start" font-size="29" font-weight="700" font-family="Microsoft YaHei, sans-serif" fill="#142f3c">DeepSeek</text><text x="1708" y="160" text-anchor="end" font-size="19" font-weight="400" font-family="Microsoft YaHei, sans-serif" fill="#446372">重试 2 次</text><defs><clipPath id="bound3"><rect width="800" height="600"/></clipPath></defs><g transform="translate(1308,182) scale(.5)" clip-path="url(#bound3)"><defs xmlns="http://www.w3.org/2000/svg">
+    <linearGradient id="m3_skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#74ebd5" />
+      <stop offset="100%" stop-color="#9face6" />
+    </linearGradient>
+    <linearGradient id="m3_oceanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0072ff" />
+      <stop offset="100%" stop-color="#00c6ff" />
+    </linearGradient>
+    <linearGradient id="m3_sandGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffd200" />
+      <stop offset="100%" stop-color="#f7971e" />
+    </linearGradient>
+    <radialGradient id="m3_sunGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#fff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="m3_bikeFrameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4b1f" />
+      <stop offset="100%" stop-color="#ff9068" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect xmlns="http://www.w3.org/2000/svg" width="800" height="400" fill="url(#m3_skyGrad)" />
+  
+  
+  <circle xmlns="http://www.w3.org/2000/svg" cx="650" cy="250" r="120" fill="url(#m3_sunGrad)" />
+  <circle xmlns="http://www.w3.org/2000/svg" cx="650" cy="250" r="40" fill="#f5af19" />
+
+  
+  <g xmlns="http://www.w3.org/2000/svg" fill="#fff" opacity="0.6">
+    <circle cx="100" cy="120" r="30" />
+    <circle cx="140" cy="100" r="40" />
+    <circle cx="180" cy="120" r="30" />
+    <rect cx="100" y="120" width="80" height="30" rx="15" />
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" fill="#fff" opacity="0.4">
+    <circle cx="400" cy="80" r="25" />
+    <circle cx="430" cy="60" r="35" />
+    <circle cx="460" cy="80" r="25" />
+    <rect cx="400" y="80" width="60" height="25" rx="12" />
+  </g>
+
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M 0,400 Q 200,380 400,400 T 800,390 L 800,480 L 0,480 Z" fill="url(#m3_oceanGrad)" />
+  
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M 50,420 Q 70,410 90,420 T 130,420 T 170,420" fill="none" stroke="#fff" stroke-width="3" opacity="0.5" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M 300,430 Q 320,415 340,430 T 380,430 T 420,430" fill="none" stroke="#fff" stroke-width="3" opacity="0.4" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M 600,415 Q 620,405 640,415 T 680,415" fill="none" stroke="#fff" stroke-width="3" opacity="0.6" />
+  <line xmlns="http://www.w3.org/2000/svg" x1="650" y1="400" x2="650" y2="420" stroke="#fff" stroke-width="4" opacity="0.3" />
+  <line xmlns="http://www.w3.org/2000/svg" x1="630" y1="405" x2="630" y2="425" stroke="#fff" stroke-width="2" opacity="0.2" />
+  <line xmlns="http://www.w3.org/2000/svg" x1="670" y1="410" x2="670" y2="430" stroke="#fff" stroke-width="2" opacity="0.2" />
+
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M 0,470 Q 300,450 800,480 L 800,600 L 0,600 Z" fill="url(#m3_sandGrad)" />
+
+  
+  <g xmlns="http://www.w3.org/2000/svg" transform="translate(180, 370)">
+    <path d="M 0,20 L 30,10 L 40,25 L 10,30 Z" fill="#6b2b06" />
+    <line x1="20" y1="15" x2="20" y2="-20" stroke="#6b2b06" stroke-width="3" />
+    <path d="M 20,-15 L 45,10 L 20,10 Z" fill="#fff" />
+  </g>
+
+  
+  <g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#2c3e50" stroke-width="2" stroke-linecap="round">
+    <path d="M 100,200 Q 110,190 120,200 Q 110,195 100,200" />
+    <path d="M 130,220 Q 140,210 150,220 Q 140,215 130,220" />
+    <path d="M 80,230 Q 95,220 110,230 Q 95,225 80,230" />
+  </g>
+
+  
+  <ellipse xmlns="http://www.w3.org/2000/svg" cx="360" cy="530" rx="160" ry="20" fill="rgba(0,0,0,0.15)" />
+
+  
+  <g xmlns="http://www.w3.org/2000/svg" transform="translate(250, 480)">
+    
+    <circle cx="0" cy="0" r="70" fill="none" stroke="#2c3e50" stroke-width="12" />
+    
+    <circle cx="0" cy="0" r="64" fill="none" stroke="#ecf0f1" stroke-width="4" />
+    
+    <circle cx="0" cy="0" r="10" fill="#ecf0f1" />
+    
+    <g stroke="#bdc3c7" stroke-width="2">
+      <line x1="0" y1="0" x2="0" y2="-64" />
+      <line x1="0" y1="0" x2="0" y2="64" />
+      <line x1="0" y1="0" x2="-64" y2="0" />
+      <line x1="0" y1="0" x2="64" y2="0" />
+      <line x1="0" y1="0" x2="-45" y2="-45" />
+      <line x1="0" y1="0" x2="45" y2="-45" />
+      <line x1="0" y1="0" x2="-45" y2="45" />
+      <line x1="0" y1="0" x2="45" y2="45" />
+    </g>
+    
+    <circle cx="-70" cy="0" r="6" fill="#e74c3c" />
+  </g>
+
+  
+  <g xmlns="http://www.w3.org/2000/svg" transform="translate(550, 480)">
+    
+    <circle cx="0" cy="0" r="70" fill="none" stroke="#2c3e50" stroke-width="12" />
+    
+    <circle cx="0" cy="0" r="64" fill="none" stroke="#ecf0f1" stroke-width="4" />
+    
+    <circle cx="0" cy="0" r="10" fill="#ecf0f1" />
+    
+    <g stroke="#bdc3c7" stroke-width="2">
+      <line x1="0" y1="0" x2="0" y2="-64" />
+      <line x1="0" y1="0" x2="0" y2="64" />
+      <line x1="0" y1="0" x2="-64" y2="0" />
+      <line x1="0" y1="0" x2="64" y2="0" />
+      <line x1="0" y1="0" x2="-45" y2="-45" />
+      <line x1="0" y1="0" x2="45" y2="-45" />
+      <line x1="0" y1="0" x2="-45" y2="45" />
+      <line x1="0" y1="0" x2="45" y2="45" />
+    </g>
+  </g>
+
+  
+  
+  <line xmlns="http://www.w3.org/2000/svg" x1="380" y1="480" x2="250" y2="480" stroke="#ff4b1f" stroke-width="6" />
+  
+  <line xmlns="http://www.w3.org/2000/svg" x1="340" y1="380" x2="250" y2="480" stroke="#ff4b1f" stroke-width="6" />
+  
+  <line xmlns="http://www.w3.org/2000/svg" x1="380" y1="480" x2="340" y2="380" stroke="#ff4b1f" stroke-width="8" />
+  
+  <line xmlns="http://www.w3.org/2000/svg" x1="380" y1="480" x2="520" y2="360" stroke="#ff4b1f" stroke-width="8" />
+  
+  <line xmlns="http://www.w3.org/2000/svg" x1="340" y1="380" x2="520" y2="360" stroke="#ff4b1f" stroke-width="8" />
+  
+  <circle xmlns="http://www.w3.org/2000/svg" cx="520" cy="360" r="6" fill="#c0392b" />
+  
+  <circle xmlns="http://www.w3.org/2000/svg" cx="380" cy="480" r="12" fill="#2c3e50" />
+
+  
+  
+  <line xmlns="http://www.w3.org/2000/svg" x1="310" y1="380" x2="380" y2="450" stroke="#d35400" stroke-width="8" stroke-linecap="round" />
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M 375,445 L 380,445 L 385,455 L 390,445 L 395,445 L 390,460 L 375,460 Z" fill="#f39c12" />
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M 280,340 C 250,330 220,360 230,380 C 250,400 280,380 290,370 Z" fill="#1a252f" />
+
+  
+  
+  <line xmlns="http://www.w3.org/2000/svg" x1="520" y1="360" x2="550" y2="480" stroke="#ff4b1f" stroke-width="6" />
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M 520,360 C 530,340 550,340 560,350" fill="none" stroke="#2c3e50" stroke-width="6" stroke-linecap="round" />
+  
+  <g xmlns="http://www.w3.org/2000/svg">
+    <rect x="480" y="340" width="40" height="30" rx="4" fill="none" stroke="#d35400" stroke-width="4" />
+    <line x1="480" y1="350" x2="520" y2="350" stroke="#d35400" stroke-width="2" />
+    <line x1="480" y1="360" x2="520" y2="360" stroke="#d35400" stroke-width="2" />
+    
+    <polygon points="500,365 505,370 510,365 508,371 510,375 505,372 500,375 502,371" fill="#e74c3c" />
+  </g>
+  
+  <circle xmlns="http://www.w3.org/2000/svg" cx="540" cy="350" r="8" fill="#f1c40f" />
+  <circle xmlns="http://www.w3.org/2000/svg" cx="540" cy="350" r="12" fill="none" stroke="#f1c40f" stroke-width="2" opacity="0.5" />
+
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M 315,380 Q 340,365 365,380 Q 340,390 315,380 Z" fill="#2c3e50" />
+
+  
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M 280,340 C 250,360 240,400 280,410 C 320,420 360,390 370,360 C 380,330 320,320 280,340 Z" fill="#ffffff" />
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M 280,340 C 250,360 240,400 280,410 C 300,415 320,410 340,400 C 300,405 270,380 280,340 Z" fill="#e2e8f0" />
+  
+  <polygon xmlns="http://www.w3.org/2000/svg" points="270,390 220,420 250,430 280,410" fill="#1a252f" />
+  <polygon xmlns="http://www.w3.org/2000/svg" points="260,400 210,430 240,435 270,415" fill="#2c3e50" />
+
+  
+  <line xmlns="http://www.w3.org/2000/svg" x1="320" y1="380" x2="380" y2="510" stroke="#d35400" stroke-width="8" stroke-linecap="round" />
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M 375,505 L 380,505 L 385,515 L 390,505 L 395,505 L 390,520 L 375,520 Z" fill="#f39c12" />
+  
+  <line xmlns="http://www.w3.org/2000/svg" x1="380" y1="510" x2="390" y2="510" stroke="#c0392b" stroke-width="1.5" />
+  <line xmlns="http://www.w3.org/2000/svg" x1="382" y1="515" x2="388" y2="515" stroke="#c0392b" stroke-width="1.5" />
+
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M 340,350 C 370,300 400,240 420,220 C 400,260 380,310 360,370 Z" fill="#ffffff" />
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M 420,220 C 400,260 380,310 360,370 L 340,350 C 370,300 400,240 420,220 Z" fill="#e2e8f0" />
+
+  
+  <circle xmlns="http://www.w3.org/2000/svg" cx="425" cy="215" r="22" fill="#ffffff" />
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M 425,193 C 440,195 447,210 445,225 C 440,230 435,232 430,235 C 420,220 415,200 425,193 Z" fill="#e2e8f0" />
+
+  
+  <circle xmlns="http://www.w3.org/2000/svg" cx="440" cy="205" r="7" fill="#fff" />
+  <circle xmlns="http://www.w3.org/2000/svg" cx="440" cy="205" r="4" fill="#f1c40f" />
+  <circle xmlns="http://www.w3.org/2000/svg" cx="440" cy="205" r="2" fill="#000" />
+
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M 445,205 Q 520,195 560,250 Q 540,265 445,225 Z" fill="#f39c12" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M 445,205 Q 520,195 560,250 Q 540,265 445,225 Z" fill="none" stroke="#d35400" stroke-width="1.5" />
+  <line xmlns="http://www.w3.org/2000/svg" x1="460" y1="215" x2="530" y2="245" stroke="#d35400" stroke-width="2" opacity="0.6" />
+
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M 445,225 C 480,260 540,270 560,250 C 530,290 470,290 440,240 Z" fill="#e67e22" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M 445,225 C 480,260 540,270 560,250 C 530,290 470,290 440,240 Z" fill="none" stroke="#c0392b" stroke-width="1.5" />
+  <line xmlns="http://www.w3.org/2000/svg" x1="465" y1="235" x2="510" y2="265" stroke="#c0392b" stroke-width="2" opacity="0.6" />
+
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M 300,340 C 280,330 260,350 270,370 C 290,390 320,380 330,360 Z" fill="#2c3e50" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M 290,350 C 280,340 270,360 280,375" fill="none" stroke="#1a252f" stroke-width="3" />
+
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M 480,480 A 70 70 0 0 1 620,480" fill="none" stroke="#ff4b1f" stroke-width="6" stroke-linecap="round" />
+
+  
+  
+  <circle xmlns="http://www.w3.org/2000/svg" cx="380" cy="480" r="8" fill="#2c3e50" />
+  
+  <line xmlns="http://www.w3.org/2000/svg" x1="380" y1="480" x2="380" y2="510" stroke="#2c3e50" stroke-width="8" stroke-linecap="round" />
+  
+  <rect xmlns="http://www.w3.org/2000/svg" x="370" y="505" width="20" height="10" rx="2" fill="#7f8c8d" />
+  
+  <line xmlns="http://www.w3.org/2000/svg" x1="380" y1="480" x2="380" y2="450" stroke="#1a252f" stroke-width="8" stroke-linecap="round" />
+  
+  <rect xmlns="http://www.w3.org/2000/svg" x="370" y="445" width="20" height="10" rx="2" fill="#7f8c8d" />
+
+  
+  <path xmlns="http://www.w3.org/2000/svg" d="M 0,550 Q 150,520 300,560 T 600,580 L 800,550 L 800,600 L 0,600 Z" fill="#f7971e" />
+  <path xmlns="http://www.w3.org/2000/svg" d="M 0,570 Q 200,540 400,580 T 800,570 L 800,600 L 0,600 Z" fill="#e67e22" />
+  
+  
+  <g xmlns="http://www.w3.org/2000/svg" fill="#2c3e50">
+    <path d="M 80,580 Q 70,550 60,530 Q 80,540 90,560 Z" />
+    <path d="M 90,580 Q 90,560 100,540 Q 100,560 100,580 Z" />
+    <path d="M 700,570 Q 690,540 680,520 Q 700,530 710,550 Z" />
+    <path d="M 710,570 Q 710,550 720,530 Q 720,550 720,570 Z" />
+  </g>
+
+  
+  <g xmlns="http://www.w3.org/2000/svg" fill="#fff" opacity="0.6">
+    <ellipse cx="200" cy="530" rx="8" ry="4" transform="rotate(-20 200 530)" />
+    <ellipse cx="450" cy="560" rx="10" ry="5" transform="rotate(30 450 560)" />
+    <ellipse cx="150" cy="550" rx="6" ry="3" transform="rotate(10 150 550)" />
+    <ellipse cx="650" cy="540" rx="12" ry="6" transform="rotate(-15 650 540)" />
+  </g>
+
+  
+  <line xmlns="http://www.w3.org/2000/svg" x1="120" y1="460" x2="180" y2="460" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.7" />
+  <line xmlns="http://www.w3.org/2000/svg" x1="140" y1="480" x2="210" y2="480" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.5" />
+  <line xmlns="http://www.w3.org/2000/svg" x1="100" y1="500" x2="170" y2="500" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.3" />
+  
+  
+  <g xmlns="http://www.w3.org/2000/svg" fill="#ffd200">
+    <circle cx="180" cy="520" r="4" />
+    <circle cx="160" cy="510" r="5" />
+    <circle cx="140" cy="525" r="3" />
+    <circle cx="170" cy="535" r="6" />
+    <circle cx="190" cy="545" r="4" />
+    <circle cx="150" cy="540" r="5" />
+  </g>
+</g><text x="1308" y="520" text-anchor="start" font-size="19" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#142f3c">deepseek/deepseek-v4-pro</text><text x="1308" y="565" text-anchor="start" font-size="25" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#146961">281.90 秒</text><text x="1708" y="565" text-anchor="end" font-size="25" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#146961">$0.083313</text><text x="1308" y="606" text-anchor="start" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif" fill="#446372">Token　输入 851　/　输出 38,877</text><text x="1308" y="640" text-anchor="start" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif" fill="#446372">SVG　11,158 字符</text><text x="1728" y="160" text-anchor="start" font-size="20" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#10766b">05</text><text x="1775" y="160" text-anchor="start" font-size="29" font-weight="700" font-family="Microsoft YaHei, sans-serif" fill="#142f3c">Qwen</text><text x="2128" y="160" text-anchor="end" font-size="19" font-weight="400" font-family="Microsoft YaHei, sans-serif" fill="#446372">重试 1 次</text><defs><clipPath id="bound4"><rect width="800" height="600"/></clipPath></defs><g transform="translate(1728,182) scale(.5)" clip-path="url(#bound4)"><defs xmlns="http://www.w3.org/2000/svg">
+<linearGradient id="m4_sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#7fd0f2" /><stop offset="0.6" stop-color="#bfe9fb" /><stop offset="1" stop-color="#e8f7fd" />
+</linearGradient>
+<linearGradient id="m4_sea" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1a6f96" /><stop offset="0.55" stop-color="#2f9cb8" /><stop offset="1" stop-color="#5cc9cf" />
+</linearGradient>
+<linearGradient id="m4_sand" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f9e7bb" /><stop offset="1" stop-color="#e6c489" />
+</linearGradient>
+<linearGradient id="m4_body" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffffff" /><stop offset="1" stop-color="#dbe6ec" />
+</linearGradient>
+<linearGradient id="m4_beak" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#ffd066" /><stop offset="1" stop-color="#f5a623" />
+</linearGradient>
+<linearGradient id="m4_pouch" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffb066" /><stop offset="1" stop-color="#f2803c" />
+</linearGradient>
+</defs>
+
+<rect xmlns="http://www.w3.org/2000/svg" x="0" y="0" width="800" height="304" fill="url(#m4_sky)" />
+<circle xmlns="http://www.w3.org/2000/svg" cx="118" cy="92" r="60" fill="#fff3c4" opacity="0.55" />
+<circle xmlns="http://www.w3.org/2000/svg" cx="118" cy="92" r="40" fill="#ffe066" />
+<g xmlns="http://www.w3.org/2000/svg" fill="#ffffff" opacity="0.9">
+<path d="M250,120 C258,102 286,98 296,112 C312,104 336,114 334,128 C346,130 348,142 336,144 L254,144 C240,142 240,126 250,120 Z" />
+<path d="M600,86 C610,68 640,66 650,82 C668,76 688,88 684,102 C696,106 694,118 682,118 L604,118 C590,116 590,94 600,86 Z" />
+<path d="M470,168 C478,156 498,154 506,164 C520,160 532,170 528,180 L472,180 C462,178 462,172 470,168 Z" opacity="0.7" />
+</g>
+<g xmlns="http://www.w3.org/2000/svg" stroke="#5a7f96" stroke-width="3" fill="none" stroke-linecap="round">
+<path d="M180,196 L192,188 L204,196" /><path d="M206,182 L216,175 L226,182" />
+</g>
+
+<rect xmlns="http://www.w3.org/2000/svg" x="0" y="300" width="800" height="145" fill="url(#m4_sea)" />
+<line xmlns="http://www.w3.org/2000/svg" x1="0" y1="301" x2="800" y2="301" stroke="#0f5c80" stroke-width="2" />
+<g xmlns="http://www.w3.org/2000/svg" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.65">
+<path d="M60,330 L96,330" /><path d="M140,352 L184,352" /><path d="M240,326 L272,326" />
+<path d="M330,346 L370,346" /><path d="M430,330 L462,330" /><path d="M520,352 L566,352" />
+<path d="M620,332 L654,332" /><path d="M700,356 L748,356" /><path d="M100,382 L150,382" />
+<path d="M300,392 L346,392" /><path d="M600,388 L646,388" /><path d="M700,404 L742,404" />
+</g>
+<g xmlns="http://www.w3.org/2000/svg">
+<path d="M676,290 L676,258 L700,290 Z" fill="#ffffff" />
+<path d="M672,258 L672,290 L654,290 Z" fill="#f0f6f8" />
+<path d="M648,290 L704,290 L696,299 L656,299 Z" fill="#e0483f" />
+</g>
+
+<path xmlns="http://www.w3.org/2000/svg" d="M0,436 C120,420 220,448 340,434 C470,420 600,450 800,430 L800,600 L0,600 Z" fill="url(#m4_sand)" />
+<path xmlns="http://www.w3.org/2000/svg" d="M0,436 C120,420 220,448 340,434 C470,420 600,450 800,430" fill="none" stroke="#ffffff" stroke-width="7" opacity="0.85" />
+<path xmlns="http://www.w3.org/2000/svg" d="M0,448 C120,433 220,460 340,446 C470,432 600,462 800,442" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.5" />
+<g xmlns="http://www.w3.org/2000/svg" fill="#d8b478" opacity="0.6">
+<ellipse cx="120" cy="520" rx="26" ry="7" /><ellipse cx="660" cy="556" rx="34" ry="8" /><ellipse cx="420" cy="576" rx="40" ry="9" />
+</g>
+<g xmlns="http://www.w3.org/2000/svg" fill="#c9a367">
+<circle cx="200" cy="560" r="5" /><circle cx="238" cy="578" r="4" /><circle cx="596" cy="512" r="4" /><circle cx="740" cy="486" r="5" />
+</g>
+<g xmlns="http://www.w3.org/2000/svg" stroke="#5fa86a" stroke-width="4" fill="none" stroke-linecap="round">
+<path d="M742,540 C736,516 730,506 720,498" /><path d="M746,540 C750,516 756,506 766,498" /><path d="M744,540 L744,504" />
+<path d="M56,566 C50,546 44,538 36,532" /><path d="M60,566 C64,546 70,538 78,532" />
+</g>
+<g xmlns="http://www.w3.org/2000/svg">
+<path d="M148,478 L157,494 L175,496 L162,508 L166,526 L148,517 L130,526 L134,508 L121,496 L139,494 Z" fill="#f2865c" />
+<circle cx="148" cy="503" r="4" fill="#ffd2b8" />
+<path d="M540,556 C548,542 570,542 578,556 C568,564 550,564 540,556 Z" fill="#fff1e0" stroke="#d9b48f" stroke-width="2" />
+<path d="M559,543 L559,562 M549,546 L552,560 M569,546 L566,560" stroke="#d9b48f" stroke-width="1.5" />
+</g>
+
+<ellipse xmlns="http://www.w3.org/2000/svg" cx="412" cy="500" rx="196" ry="17" fill="#c99f5f" opacity="0.45" />
+
+<g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#2e3a44" stroke-width="9">
+<circle cx="280" cy="430" r="66" /><circle cx="545" cy="430" r="66" />
+</g>
+<g xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#d7dee2" stroke-width="4">
+<circle cx="280" cy="430" r="57" /><circle cx="545" cy="430" r="57" />
+</g>
+<g xmlns="http://www.w3.org/2000/svg" stroke="#b9c4ca" stroke-width="2.5">
+<line x1="338" y1="430" x2="222" y2="430" /><line x1="280" y1="372" x2="280" y2="488" />
+<line x1="321" y1="389" x2="239" y2="471" /><line x1="321" y1="471" x2="239" y2="389" />
+<line x1="603" y1="430" x2="487" y2="430" /><line x1="545" y1="372" x2="545" y2="488" />
+<line x1="586" y1="389" x2="504" y2="471" /><line x1="586" y1="471" x2="504" y2="389" />
+</g>
+<g xmlns="http://www.w3.org/2000/svg" stroke="#5b6a74" stroke-width="2" fill="none">
+<line x1="400" y1="418" x2="282" y2="423" /><line x1="400" y1="447" x2="282" y2="438" />
+</g>
+<circle xmlns="http://www.w3.org/2000/svg" cx="280" cy="430" r="9" fill="#6b7780" /><circle xmlns="http://www.w3.org/2000/svg" cx="545" cy="430" r="9" fill="#6b7780" />
+
+<g xmlns="http://www.w3.org/2000/svg" stroke="#e0483f" stroke-width="10" stroke-linecap="round" fill="none">
+<path d="M400,432 L357,334" /><path d="M359,338 L502,341" /><path d="M400,432 L499,349" />
+<path d="M400,432 L282,430" /><path d="M361,342 L281,428" />
+</g>
+<path xmlns="http://www.w3.org/2000/svg" d="M502,336 L513,362" stroke="#c33a32" stroke-width="11" stroke-linecap="round" />
+<path xmlns="http://www.w3.org/2000/svg" d="M513,362 L545,428" stroke="#3a4650" stroke-width="8" stroke-linecap="round" />
+<path xmlns="http://www.w3.org/2000/svg" d="M502,338 C498,318 514,308 538,314" fill="none" stroke="#3a4650" stroke-width="7" stroke-linecap="round" />
+<circle xmlns="http://www.w3.org/2000/svg" cx="540" cy="315" r="6" fill="#2e3a44" />
+<path xmlns="http://www.w3.org/2000/svg" d="M320,327 C332,313 374,313 386,326 C372,336 332,336 320,327 Z" fill="#2e3a44" />
+<circle xmlns="http://www.w3.org/2000/svg" cx="400" cy="432" r="16" fill="none" stroke="#8b969d" stroke-width="4" />
+<circle xmlns="http://www.w3.org/2000/svg" cx="400" cy="432" r="6" fill="#5b6a74" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M400,432 L364,410" stroke="#7c878f" stroke-width="7" stroke-linecap="round" />
+<rect xmlns="http://www.w3.org/2000/svg" x="342" y="404" width="30" height="9" rx="3" fill="#3a4650" />
+<path xmlns="http://www.w3.org/2000/svg" d="M356,320 C349,352 349,382 357,402" fill="none" stroke="#dd8a2c" stroke-width="12" stroke-linecap="round" />
+<path xmlns="http://www.w3.org/2000/svg" d="M342,398 C356,393 372,398 378,405 C370,412 350,414 340,407 Z" fill="#dd8a2c" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M296,262 C272,248 250,244 234,250 C250,264 260,278 266,294 C280,290 292,278 298,268 Z" fill="#eaf1f5" stroke="#c6d4db" stroke-width="2" />
+<path xmlns="http://www.w3.org/2000/svg" d="M294,258 C302,214 350,206 394,224 C422,236 430,264 421,292 C412,320 379,334 343,329 C308,324 286,300 294,258 Z" fill="url(#m4_body)" stroke="#c6d4db" stroke-width="2.5" />
+<path xmlns="http://www.w3.org/2000/svg" d="M300,296 C324,318 372,324 414,300 C404,322 374,334 343,329 C321,326 306,313 300,296 Z" fill="#cfdae1" opacity="0.7" />
+<path xmlns="http://www.w3.org/2000/svg" d="M402,248 C404,214 424,192 450,186" fill="none" stroke="#fdfdfb" stroke-width="36" stroke-linecap="round" />
+<path xmlns="http://www.w3.org/2000/svg" d="M414,244 C416,216 430,200 448,193" fill="none" stroke="#dde7ec" stroke-width="6" stroke-linecap="round" opacity="0.8" />
+<ellipse xmlns="http://www.w3.org/2000/svg" cx="462" cy="184" rx="28" ry="25" fill="#fdfdfb" stroke="#c6d4db" stroke-width="2" />
+<path xmlns="http://www.w3.org/2000/svg" d="M479,175 C520,179 570,191 607,206 C570,203 519,199 479,196 Z" fill="url(#m4_beak)" stroke="#dc9020" stroke-width="2" />
+<path xmlns="http://www.w3.org/2000/svg" d="M479,197 C494,240 550,250 605,209 C560,205 516,201 479,197 Z" fill="url(#m4_pouch)" stroke="#dd7434" stroke-width="2" />
+<path xmlns="http://www.w3.org/2000/svg" d="M486,206 C500,232 542,240 588,214" fill="none" stroke="#e08b48" stroke-width="2" opacity="0.8" />
+<line xmlns="http://www.w3.org/2000/svg" x1="482" y1="191" x2="601" y2="204" stroke="#c9821c" stroke-width="1.6" />
+<circle xmlns="http://www.w3.org/2000/svg" cx="470" cy="176" r="5.5" fill="#2e3a44" /><circle xmlns="http://www.w3.org/2000/svg" cx="472" cy="174" r="1.8" fill="#ffffff" />
+<path xmlns="http://www.w3.org/2000/svg" d="M440,166 C450,158 464,157 474,162" fill="none" stroke="#c6d4db" stroke-width="2.5" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M382,318 C392,352 404,392 424,442" fill="none" stroke="#ff9c33" stroke-width="13" stroke-linecap="round" />
+<path xmlns="http://www.w3.org/2000/svg" d="M400,432 L436,456" stroke="#8b969d" stroke-width="7" stroke-linecap="round" />
+<rect xmlns="http://www.w3.org/2000/svg" x="420" y="452" width="32" height="9" rx="3" fill="#2e3a44" />
+<path xmlns="http://www.w3.org/2000/svg" d="M416,444 C432,438 452,442 460,450 C452,459 430,461 414,454 Z" fill="#ff9c33" stroke="#e07f22" stroke-width="2" />
+<path xmlns="http://www.w3.org/2000/svg" d="M430,441 L433,457 M444,442 L446,457" stroke="#e07f22" stroke-width="1.8" />
+
+<path xmlns="http://www.w3.org/2000/svg" d="M380,242 C420,242 470,272 512,304 C522,311 522,321 512,325 C496,329 458,308 422,296 C396,287 377,272 380,242 Z" fill="#f4f9fb" stroke="#bfced6" stroke-width="2.5" />
+<g xmlns="http://www.w3.org/2000/svg" stroke="#c6d4db" stroke-width="2" fill="none">
+<path d="M392,262 C424,272 462,292 500,314" /><path d="M398,278 C428,286 462,302 496,320" />
+</g>
+<path xmlns="http://www.w3.org/2000/svg" d="M508,306 C520,310 524,318 514,324 C506,327 500,322 500,314 Z" fill="#e6eef2" stroke="#bfced6" stroke-width="2" />
+</g><text x="1728" y="520" text-anchor="start" font-size="19" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#142f3c">qwen/qwen4-max</text><text x="1728" y="565" text-anchor="start" font-size="25" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#146961">212.19 秒</text><text x="2128" y="565" text-anchor="end" font-size="25" font-weight="600" font-family="Microsoft YaHei, sans-serif" fill="#146961">$0.089129</text><text x="1728" y="606" text-anchor="start" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif" fill="#446372">Token　输入 516　/　输出 20,677</text><text x="1728" y="640" text-anchor="start" font-size="20" font-weight="400" font-family="Microsoft YaHei, sans-serif" fill="#446372">SVG　8,424 字符</text></svg>

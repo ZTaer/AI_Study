@@ -1,0 +1,260 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#74ebd5"/>
+      <stop offset="100%" stop-color="#9face6"/>
+    </linearGradient>
+    <linearGradient id="oceanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0072ff"/>
+      <stop offset="100%" stop-color="#00c6ff"/>
+    </linearGradient>
+    <linearGradient id="sandGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffd200"/>
+      <stop offset="100%" stop-color="#f7971e"/>
+    </linearGradient>
+    <radialGradient id="sunGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bikeFrameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4b1f"/>
+      <stop offset="100%" stop-color="#ff9068"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 天空 -->
+  <rect width="800" height="400" fill="url(#skyGrad)"/>
+  
+  <!-- 太阳 -->
+  <circle cx="650" cy="250" r="120" fill="url(#sunGrad)"/>
+  <circle cx="650" cy="250" r="40" fill="#f5af19"/>
+
+  <!-- 云朵 -->
+  <g fill="#fff" opacity="0.6">
+    <circle cx="100" cy="120" r="30"/>
+    <circle cx="140" cy="100" r="40"/>
+    <circle cx="180" cy="120" r="30"/>
+    <rect cx="100" y="120" width="80" height="30" rx="15"/>
+  </g>
+  <g fill="#fff" opacity="0.4">
+    <circle cx="400" cy="80" r="25"/>
+    <circle cx="430" cy="60" r="35"/>
+    <circle cx="460" cy="80" r="25"/>
+    <rect cx="400" y="80" width="60" height="25" rx="12"/>
+  </g>
+
+  <!-- 海洋 -->
+  <path d="M 0,400 Q 200,380 400,400 T 800,390 L 800,480 L 0,480 Z" fill="url(#oceanGrad)"/>
+  
+  <!-- 海面波浪与反光 -->
+  <path d="M 50,420 Q 70,410 90,420 T 130,420 T 170,420" fill="none" stroke="#fff" stroke-width="3" opacity="0.5"/>
+  <path d="M 300,430 Q 320,415 340,430 T 380,430 T 420,430" fill="none" stroke="#fff" stroke-width="3" opacity="0.4"/>
+  <path d="M 600,415 Q 620,405 640,415 T 680,415" fill="none" stroke="#fff" stroke-width="3" opacity="0.6"/>
+  <line x1="650" y1="400" x2="650" y2="420" stroke="#fff" stroke-width="4" opacity="0.3"/>
+  <line x1="630" y1="405" x2="630" y2="425" stroke="#fff" stroke-width="2" opacity="0.2"/>
+  <line x1="670" y1="410" x2="670" y2="430" stroke="#fff" stroke-width="2" opacity="0.2"/>
+
+  <!-- 沙滩 -->
+  <path d="M 0,470 Q 300,450 800,480 L 800,600 L 0,600 Z" fill="url(#sandGrad)"/>
+
+  <!-- 背景元素：小船 -->
+  <g transform="translate(180, 370)">
+    <path d="M 0,20 L 30,10 L 40,25 L 10,30 Z" fill="#6b2b06"/>
+    <line x1="20" y1="15" x2="20" y2="-20" stroke="#6b2b06" stroke-width="3"/>
+    <path d="M 20,-15 L 45,10 L 20,10 Z" fill="#fff"/>
+  </g>
+
+  <!-- 背景元素：海鸟群 -->
+  <g fill="none" stroke="#2c3e50" stroke-width="2" stroke-linecap="round">
+    <path d="M 100,200 Q 110,190 120,200 Q 110,195 100,200"/>
+    <path d="M 130,220 Q 140,210 150,220 Q 140,215 130,220"/>
+    <path d="M 80,230 Q 95,220 110,230 Q 95,225 80,230"/>
+  </g>
+
+  <!-- 投影 -->
+  <ellipse cx="360" cy="530" rx="160" ry="20" fill="rgba(0,0,0,0.15)"/>
+
+  <!-- 自行车后轮 -->
+  <g transform="translate(250, 480)">
+    <!-- 轮胎 -->
+    <circle cx="0" cy="0" r="70" fill="none" stroke="#2c3e50" stroke-width="12"/>
+    <!-- 轮圈 -->
+    <circle cx="0" cy="0" r="64" fill="none" stroke="#ecf0f1" stroke-width="4"/>
+    <!-- 花鼓 -->
+    <circle cx="0" cy="0" r="10" fill="#ecf0f1"/>
+    <!-- 辐条 -->
+    <g stroke="#bdc3c7" stroke-width="2">
+      <line x1="0" y1="0" x2="0" y2="-64"/>
+      <line x1="0" y1="0" x2="0" y2="64"/>
+      <line x1="0" y1="0" x2="-64" y2="0"/>
+      <line x1="0" y1="0" x2="64" y2="0"/>
+      <line x1="0" y1="0" x2="-45" y2="-45"/>
+      <line x1="0" y1="0" x2="45" y2="-45"/>
+      <line x1="0" y1="0" x2="-45" y2="45"/>
+      <line x1="0" y1="0" x2="45" y2="45"/>
+    </g>
+    <!-- 后反光板 -->
+    <circle cx="-70" cy="0" r="6" fill="#e74c3c"/>
+  </g>
+
+  <!-- 自行车前轮 -->
+  <g transform="translate(550, 480)">
+    <!-- 轮胎 -->
+    <circle cx="0" cy="0" r="70" fill="none" stroke="#2c3e50" stroke-width="12"/>
+    <!-- 轮圈 -->
+    <circle cx="0" cy="0" r="64" fill="none" stroke="#ecf0f1" stroke-width="4"/>
+    <!-- 花鼓 -->
+    <circle cx="0" cy="0" r="10" fill="#ecf0f1"/>
+    <!-- 辐条 -->
+    <g stroke="#bdc3c7" stroke-width="2">
+      <line x1="0" y1="0" x2="0" y2="-64"/>
+      <line x1="0" y1="0" x2="0" y2="64"/>
+      <line x1="0" y1="0" x2="-64" y2="0"/>
+      <line x1="0" y1="0" x2="64" y2="0"/>
+      <line x1="0" y1="0" x2="-45" y2="-45"/>
+      <line x1="0" y1="0" x2="45" y2="-45"/>
+      <line x1="0" y1="0" x2="-45" y2="45"/>
+      <line x1="0" y1="0" x2="45" y2="45"/>
+    </g>
+  </g>
+
+  <!-- 自行车车架（后叉与中轴） -->
+  <!-- 后下叉 -->
+  <line x1="380" y1="480" x2="250" y2="480" stroke="#ff4b1f" stroke-width="6"/>
+  <!-- 后上叉 -->
+  <line x1="340" y1="380" x2="250" y2="480" stroke="#ff4b1f" stroke-width="6"/>
+  <!-- 座杆 -->
+  <line x1="380" y1="480" x2="340" y2="380" stroke="#ff4b1f" stroke-width="8"/>
+  <!-- 下管 -->
+  <line x1="380" y1="480" x2="520" y2="360" stroke="#ff4b1f" stroke-width="8"/>
+  <!-- 上管 -->
+  <line x1="340" y1="380" x2="520" y2="360" stroke="#ff4b1f" stroke-width="8"/>
+  <!-- 头管 -->
+  <circle cx="520" cy="360" r="6" fill="#c0392b"/>
+  <!-- 中轴 -->
+  <circle cx="380" cy="480" r="12" fill="#2c3e50"/>
+
+  <!-- 鹈鹕身体（后腿与后侧翅膀） -->
+  <!-- 后腿 -->
+  <line x1="310" y1="380" x2="380" y2="450" stroke="#d35400" stroke-width="8" stroke-linecap="round"/>
+  <!-- 后蹼足 -->
+  <path d="M 375,445 L 380,445 L 385,455 L 390,445 L 395,445 L 390,460 L 375,460 Z" fill="#f39c12"/>
+  <!-- 后侧翅膀 -->
+  <path d="M 280,340 C 250,330 220,360 230,380 C 250,400 280,380 290,370 Z" fill="#1a252f"/>
+
+  <!-- 自行车前叉与车把 -->
+  <!-- 前叉 -->
+  <line x1="520" y1="360" x2="550" y2="480" stroke="#ff4b1f" stroke-width="6"/>
+  <!-- 车把 -->
+  <path d="M 520,360 C 530,340 550,340 560,350" fill="none" stroke="#2c3e50" stroke-width="6" stroke-linecap="round"/>
+  <!-- 车筐 -->
+  <g>
+    <rect x="480" y="340" width="40" height="30" rx="4" fill="none" stroke="#d35400" stroke-width="4"/>
+    <line x1="480" y1="350" x2="520" y2="350" stroke="#d35400" stroke-width="2"/>
+    <line x1="480" y1="360" x2="520" y2="360" stroke="#d35400" stroke-width="2"/>
+    <!-- 筐中的海星 -->
+    <polygon points="500,365 505,370 510,365 508,371 510,375 505,372 500,375 502,371" fill="#e74c3c"/>
+  </g>
+  <!-- 前灯 -->
+  <circle cx="540" cy="350" r="8" fill="#f1c40f"/>
+  <circle cx="540" cy="350" r="12" fill="none" stroke="#f1c40f" stroke-width="2" opacity="0.5"/>
+
+  <!-- 车座 -->
+  <path d="M 315,380 Q 340,365 365,380 Q 340,390 315,380 Z" fill="#2c3e50"/>
+
+  <!-- 鹈鹕主体（身体、头、脖子、前腿） -->
+  <!-- 躯干 -->
+  <path d="M 280,340 C 250,360 240,400 280,410 C 320,420 360,390 370,360 C 380,330 320,320 280,340 Z" fill="#ffffff"/>
+  <!-- 躯干阴影 -->
+  <path d="M 280,340 C 250,360 240,400 280,410 C 300,415 320,410 340,400 C 300,405 270,380 280,340 Z" fill="#e2e8f0"/>
+  <!-- 尾巴羽毛 -->
+  <polygon points="270,390 220,420 250,430 280,410" fill="#1a252f"/>
+  <polygon points="260,400 210,430 240,435 270,415" fill="#2c3e50"/>
+
+  <!-- 前腿 -->
+  <line x1="320" y1="380" x2="380" y2="510" stroke="#d35400" stroke-width="8" stroke-linecap="round"/>
+  <!-- 前蹼足 -->
+  <path d="M 375,505 L 380,505 L 385,515 L 390,505 L 395,505 L 390,520 L 375,520 Z" fill="#f39c12"/>
+  <!-- 脚趾线 -->
+  <line x1="380" y1="510" x2="390" y2="510" stroke="#c0392b" stroke-width="1.5"/>
+  <line x1="382" y1="515" x2="388" y2="515" stroke="#c0392b" stroke-width="1.5"/>
+
+  <!-- 脖子 -->
+  <path d="M 340,350 C 370,300 400,240 420,220 C 400,260 380,310 360,370 Z" fill="#ffffff"/>
+  <!-- 脖子阴影 -->
+  <path d="M 420,220 C 400,260 380,310 360,370 L 340,350 C 370,300 400,240 420,220 Z" fill="#e2e8f0"/>
+
+  <!-- 头部 -->
+  <circle cx="425" cy="215" r="22" fill="#ffffff"/>
+  <!-- 头部阴影 -->
+  <path d="M 425,193 C 440,195 447,210 445,225 C 440,230 435,232 430,235 C 420,220 415,200 425,193 Z" fill="#e2e8f0"/>
+
+  <!-- 眼睛 -->
+  <circle cx="440" cy="205" r="7" fill="#fff"/>
+  <circle cx="440" cy="205" r="4" fill="#f1c40f"/>
+  <circle cx="440" cy="205" r="2" fill="#000"/>
+
+  <!-- 鹈鹕标志性的大嘴：上喙 -->
+  <path d="M 445,205 Q 520,195 560,250 Q 540,265 445,225 Z" fill="#f39c12"/>
+  <path d="M 445,205 Q 520,195 560,250 Q 540,265 445,225 Z" fill="none" stroke="#d35400" stroke-width="1.5"/>
+  <line x1="460" y1="215" x2="530" y2="245" stroke="#d35400" stroke-width="2" opacity="0.6"/>
+
+  <!-- 鹈鹕标志性的大嘴：下喙（喉囊） -->
+  <path d="M 445,225 C 480,260 540,270 560,250 C 530,290 470,290 440,240 Z" fill="#e67e22"/>
+  <path d="M 445,225 C 480,260 540,270 560,250 C 530,290 470,290 440,240 Z" fill="none" stroke="#c0392b" stroke-width="1.5"/>
+  <line x1="465" y1="235" x2="510" y2="265" stroke="#c0392b" stroke-width="2" opacity="0.6"/>
+
+  <!-- 前侧翅膀（突出轮廓） -->
+  <path d="M 300,340 C 280,330 260,350 270,370 C 290,390 320,380 330,360 Z" fill="#2c3e50"/>
+  <path d="M 290,350 C 280,340 270,360 280,375" fill="none" stroke="#1a252f" stroke-width="3"/>
+
+  <!-- 前轮挡泥板 -->
+  <path d="M 480,480 A 70 70 0 0 1 620,480" fill="none" stroke="#ff4b1f" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- 脚踏曲柄与脚踏板 -->
+  <!-- 曲柄轴 -->
+  <circle cx="380" cy="480" r="8" fill="#2c3e50"/>
+  <!-- 脚踏曲柄（右/前） -->
+  <line x1="380" y1="480" x2="380" y2="510" stroke="#2c3e50" stroke-width="8" stroke-linecap="round"/>
+  <!-- 踏板（右/前） -->
+  <rect x="370" y="505" width="20" height="10" rx="2" fill="#7f8c8d"/>
+  <!-- 脚踏曲柄（左/后） -->
+  <line x1="380" y1="480" x2="380" y2="450" stroke="#1a252f" stroke-width="8" stroke-linecap="round"/>
+  <!-- 踏板（左/后） -->
+  <rect x="370" y="445" width="20" height="10" rx="2" fill="#7f8c8d"/>
+
+  <!-- 前景元素：沙丘与草丛 -->
+  <path d="M 0,550 Q 150,520 300,560 T 600,580 L 800,550 L 800,600 L 0,600 Z" fill="#f7971e"/>
+  <path d="M 0,570 Q 200,540 400,580 T 800,570 L 800,600 L 0,600 Z" fill="#e67e22"/>
+  
+  <!-- 草丛 -->
+  <g fill="#2c3e50">
+    <path d="M 80,580 Q 70,550 60,530 Q 80,540 90,560 Z"/>
+    <path d="M 90,580 Q 90,560 100,540 Q 100,560 100,580 Z"/>
+    <path d="M 700,570 Q 690,540 680,520 Q 700,530 710,550 Z"/>
+    <path d="M 710,570 Q 710,550 720,530 Q 720,550 720,570 Z"/>
+  </g>
+
+  <!-- 沙滩上的细节：贝壳与小洞 -->
+  <g fill="#fff" opacity="0.6">
+    <ellipse cx="200" cy="530" rx="8" ry="4" transform="rotate(-20 200 530)"/>
+    <ellipse cx="450" cy="560" rx="10" ry="5" transform="rotate(30 450 560)"/>
+    <ellipse cx="150" cy="550" rx="6" ry="3" transform="rotate(10 150 550)"/>
+    <ellipse cx="650" cy="540" rx="12" ry="6" transform="rotate(-15 650 540)"/>
+  </g>
+
+  <!-- 速度线与飞溅的沙粒（体现动感） -->
+  <line x1="120" y1="460" x2="180" y2="460" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <line x1="140" y1="480" x2="210" y2="480" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+  <line x1="100" y1="500" x2="170" y2="500" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.3"/>
+  
+  <!-- 车轮后飞溅的沙砾 -->
+  <g fill="#ffd200">
+    <circle cx="180" cy="520" r="4"/>
+    <circle cx="160" cy="510" r="5"/>
+    <circle cx="140" cy="525" r="3"/>
+    <circle cx="170" cy="535" r="6"/>
+    <circle cx="190" cy="545" r="4"/>
+    <circle cx="150" cy="540" r="5"/>
+  </g>
+</svg>
