@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "categories": [
+    {"id": 1, "name": "水果"},
+    {"id": 2, "name": "蔬菜"}
+  ],
+  "products": [
+    {"id": 101, "category_id": 1, "name": "苹果", "unit": "斤"},
+    {"id": 102, "category_id": 1, "name": "香蕉", "unit": "斤"},
+    {"id": 103, "category_id": 1, "name": "葡萄", "unit": "斤"},
+    {"id": 104, "category_id": 1, "name": "西瓜", "unit": "斤"},
+    {"id": 201, "category_id": 2, "name": "白菜", "unit": "斤"},
+    {"id": 202, "category_id": 2, "name": "土豆", "unit": "斤"},
+    {"id": 203, "category_id": 2, "name": "西红柿", "unit": "斤"}
+  ],
+  "prices": [
+    {"product_id": 101, "price_date": "2026-12-26", "price_fen": 500},
+    {"product_id": 102, "price_date": "2026-12-26", "price_fen": 350},
+    {"product_id": 103, "price_date": "2026-12-26", "price_fen": 900},
+    {"product_id": 104, "price_date": "2026-12-26", "price_fen": 200},
+    {"product_id": 201, "price_date": "2026-12-26", "price_fen": 150},
+    {"product_id": 202, "price_date": "2026-12-26", "price_fen": 250},
+    {"product_id": 203, "price_date": "2026-12-26", "price_fen": 400},
+    {"product_id": 101, "price_date": "2026-12-27", "price_fen": 600},
+    {"product_id": 102, "price_date": "2026-12-27", "price_fen": 300},
+    {"product_id": 103, "price_date": "2026-12-27", "price_fen": 800},
+    {"product_id": 104, "price_date": "2026-12-27", "price_fen": 250},
+    {"product_id": 201, "price_date": "2026-12-27", "price_fen": 180},
+    {"product_id": 202, "price_date": "2026-12-27", "price_fen": 250},
+    {"product_id": 203, "price_date": "2026-12-27", "price_fen": 350}
+  ]
+}
