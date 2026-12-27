@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5BA3D9"/>
+      <stop offset="60%" stop-color="#87CEEB"/>
+      <stop offset="100%" stop-color="#B8E4F0"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2E86AB"/>
+      <stop offset="40%" stop-color="#3498DB"/>
+      <stop offset="100%" stop-color="#5DADE2"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5DEB3"/>
+      <stop offset="100%" stop-color="#E8C97A"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF8F0"/>
+      <stop offset="100%" stop-color="#F0E6D8"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FFF9C4"/>
+      <stop offset="50%" stop-color="#FFE082"/>
+      <stop offset="100%" stop-color="#FFB74D40"/>
+    </radialGradient>
+  </defs>
+  <!-- 天空 -->
+  <rect x="0" y="0" width="800" height="340" fill="url(#sky)"/>
+  <!-- 太阳 -->
+  <circle cx="680" cy="100" r="50" fill="url(#sun)"/>
+  <!-- 云朵 -->
+  <g fill="#FFFFFFDD">
+    <ellipse cx="200" cy="80" rx="50" ry="20"/>
+    <ellipse cx="240" cy="70" rx="40" ry="25"/>
+    <ellipse cx="170" cy="75" rx="35" ry="18"/>
+    <ellipse cx="550" cy="120" rx="45" ry="18"/>
+    <ellipse cx="590" cy="110" rx="38" ry="22"/>
+    <ellipse cx="520" cy="115" rx="30" ry="16"/>
+  </g>
+  <!-- 远山 -->
+  <polygon points="0,340 100,240 200,310 300,230 400,300 500,250 600,290 700,235 800,300 800,340" fill="#8BBFA0"/>
+  <!-- 海洋 -->
+  <rect x="0" y="310" width="800" height="90" fill="url(#sea)"/>
+  <!-- 海浪 -->
+  <path d="M0,370 Q50,360 100,370 Q150,380 200,370 Q250,360 300,370 Q350,380 400,370 Q450,360 500,370 Q550,380 600,370 Q650,360 700,370 Q750,380 800,370" fill="none" stroke="#FFFFFF44" stroke-width="3"/>
+  <!-- 沙滩 -->
+  <path d="M0,380 Q200,360 400,380 Q600,400 800,370 L800,600 L0,600 Z" fill="url(#sand)"/>
+  <!-- 沙滩纹理点 -->
+  <g fill="#D4B06060">
+    <circle cx="100" cy="420" r="2"/><circle cx="150" cy="440" r="1.5"/>
+    <circle cx="250" cy="415" r="2"/><circle cx="300" cy="450" r="1.5"/>
+    <circle cx="500" cy="430" r="2"/><circle cx="550" cy="460" r="1.5"/>
+    <circle cx="650" cy="420" r="2"/><circle cx="700" cy="445" r="1.5"/>
+  </g>
+  <!-- 后轮 -->
+  <circle cx="520" cy="410" r="55" fill="none" stroke="#333" stroke-width="8"/>
+  <circle cx="520" cy="410" r="50" fill="none" stroke="#555" stroke-width="2"/>
+  <circle cx="520" cy="410" r="10" fill="#666"/>
+  <g stroke="#777" stroke-width="1.5">
+    <line x1="520" y1="360" x2="520" y2="460"/>
+    <line x1="470" y1="410" x2="570" y2="410"/>
+    <line x1="484" y1="374" x2="556" y2="446"/>
+    <line x1="556" y1="374" x2="484" y2="446"/>
+  </g>
+  <!-- 前轮 -->
+  <circle cx="300" cy="410" r="55" fill="none" stroke="#333" stroke-width="8"/>
+  <circle cx="300" cy="410" r="50" fill="none" stroke="#555" stroke-width="2"/>
+  <circle cx="300" cy="410" r="10" fill="#666"/>
+  <g stroke="#777" stroke-width="1.5">
+    <line x1="300" y1="360" x2="300" y2="460"/>
+    <line x1="250" y1="410" x2="350" y2="410"/>
+    <line x1="264" y1="374" x2="336" y2="446"/>
+    <line x1="336" y1="374" x2="264" y2="446"/>
+  </g>
+  <!-- 车架 -->
+  <g stroke="#CC3333" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <polyline points="300,410 380,340 520,410"/>
+    <line x1="380" y1="340" x2="420" y2="300"/>
+    <line x1="420" y1="300" x2="520" y2="410"/>
+    <line x1="380" y1="340" x2="380" y2="280"/>
+    <line x1="300" y1="410" x2="420" y2="360"/>
+    <line x1="420" y1="360" x2="520" y2="410"/>
+  </g>
+  <!-- 车座 -->
+  <ellipse cx="375" cy="275" rx="22" ry="8" fill="#222"/>
+  <!-- 车把 -->
+  <g stroke="#666" stroke-width="6" stroke-linecap="round" fill="none">
+    <line x1="380" y1="280" x2="395" y2="265"/>
+    <line x1="390" y1="268" x2="410" y2="260"/>
+    <line x1="395" y1="265" x2="385" y2="255"/>
+  </g>
+  <!-- 脚踏中轴 -->
+  <circle cx="420" cy="360" r="8" fill="#333"/>
+  <!-- 链条齿轮 -->
+  <ellipse cx="420" cy="360" rx="15" ry="8" fill="none" stroke="#555" stroke-width="3"/>
+  <!-- 后齿轮 -->
+  <ellipse cx="520" cy="410" rx="8" ry="5" fill="none" stroke="#555" stroke-width="2"/>
+  <!-- 链条 -->
+  <path d="M420,352 L510,405" stroke="#888" stroke-width="2" fill="none"/>
+  <path d="M420,368 L515,415" stroke="#888" stroke-width="2" fill="none"/>
+  <!-- 脚踏曲柄 -->
+  <line x1="420" y1="360" x2="405" y2="345" stroke="#444" stroke-width="5" stroke-linecap="round"/>
+  <line x1="420" y1="360" x2="435" y2="375" stroke="#444" stroke-width="5" stroke-linecap="round"/>
+  <!-- 脚踏板 -->
+  <rect x="395" y="338" width="20" height="6" rx="2" fill="#555" transform="rotate(-30,405,341)"/>
+  <rect x="428" y="372" width="20" height="6" rx="2" fill="#555" transform="rotate(-30,438,375)"/>
+  <!-- 鹈鹕身体 -->
+  <g>
+    <!-- 身体主体 -->
+    <ellipse cx="390" cy="240" rx="40" ry="30" fill="url(#body)" stroke="#D4C5B0" stroke-width="1.5"/>
+    <!-- 胸部 -->
+    <ellipse cx="410" cy="250" rx="28" ry="22" fill="#FFF5E8"/>
+    <!-- 尾部羽毛 -->
+    <path d="M355,235 Q340,220 345,240 Q335,235 340,250 Q355,245 365,248Z" fill="#E8D8C0" stroke="#D4C5B0" stroke-width="1"/>
+    <!-- 翅膀 -->
+    <path d="M375,220 Q360,200 370,210 Q380,195 390,215 Q400,200 410,225 Q395,225 385,228Z" fill="#E0D0B8" stroke="#C8B898" stroke-width="1.5"/>
+    <!-- 翅膀折叠细节 -->
+    <path d="M370,215 Q380,205 395,220" fill="none" stroke="#C0A880" stroke-width="1"/>
+    <path d="M375,225 Q385,215 400,228" fill="none" stroke="#C0A880" stroke-width="1" opacity="0.6"/>
+    <!-- 脖子 -->
+    <path d="M410,225 Q420,200 415,180 Q410,165 400,155" fill="url(#body)" stroke="#D4C5B0" stroke-width="1.5"/>
+    <!-- 头部 -->
+    <ellipse cx="405" cy="145" rx="22" ry="20" fill="url(#body)" stroke="#D4C5B0" stroke-width="1.5"/>
+    <!-- 头顶羽毛 -->
+    <path d="M395,128 Q390,115 395,118 Q398,108 400,120 Q405,110 405,125" fill="#F0E0C8" stroke="#D4C5B0" stroke-width="1"/>
+    <!-- 眼睛 -->
+    <ellipse cx="413" cy="138" rx="5" ry="5.5" fill="white"/>
+    <ellipse cx="414" cy="138" rx="3" ry="3.5" fill="#1a1a1a"/>
+    <circle cx="415" cy="136" r="1.2" fill="white"/>
+    <!-- 眼周 -->
+    <ellipse cx="413" cy="138" rx="7" ry="7" fill="none" stroke="#D4B896" stroke-width="1"/>
+    <!-- 上喙 -->
+    <path d="M420,140 L455,130 L465,135 L458,140 L420,150Z" fill="#F5A623" stroke="#D4831C" stroke-width="1.5"/>
+    <!-- 下喙和喉囊 -->
+    <path d="M420,150 L460,145 L462,150 L455,155 L420,155Z" fill="#F7B84C" stroke="#D4831C" stroke-width="1.5"/>
+    <!-- 喉囊 -->
+    <path d="M420,155 Q440,175 455,160 Q460,155 462,150" fill="#F7B84C" stroke="#D4831C" stroke-width="1.5" opacity="0.9"/>
+    <path d="M422,155 Q435,170 450,160" fill="none" stroke="#E89520" stroke-width="0.8" opacity="0.5"/>
+    <!-- 喉囊下垂 -->
+    <path d="M445,148 Q448,170 450,175 Q455,165 458,148" fill="#F5A62360" stroke="#D4831C60" stroke-width="1"/>
+    <!-- 喉囊鼓胀 -->
+    <ellipse cx="440" cy="160" rx="12" ry="10" fill="#F7B84C80" stroke="#D4831C50" stroke-width="1"/>
+    <!-- 蹼足（后脚，在踏板上） -->
+    <g transform="translate(405,345) rotate(-30)">
+      <rect x="-3" y="-8" width="14" height="8" rx="3" fill="#F5A623"/>
+      <path d="M-3,-4 L-8,-12 L-3,-10 L2,-14 L4,-9 L10,-11 L5,-5Z" fill="#F0C040" stroke="#D4831C" stroke-width="0.8"/>
+    </g>
+    <!-- 蹼足（前脚，在踏板上） -->
+    <g transform="translate(438,372) rotate(-25)">
+      <rect x="-3" y="-8" width="14" height="8" rx="3" fill="#F5A623"/>
+      <path d="M-3,-4 L-8,-12 L-3,-10 L2,-14 L4,-9 L10,-11 L5,-5Z" fill="#F0C040" stroke="#D4831C" stroke-width="0.8"/>
+    </g>
+  </g>
+  <!-- 腿（连接身体和脚踏） -->
+  <line x1="390" y1="265" x2="405" y2="345" stroke="#F5A623" stroke-width="5" stroke-linecap="round"/>
+  <line x1="395" y1="268" x2="438" y2="375" stroke="#F5A623" stroke-width="5" stroke-linecap="round"/>
+  <!-- 车把与手/翅尖交互 -->
+  <path d="M395,225 Q400,250 410,260" fill="none" stroke="#E0D0B8" stroke-width="6" stroke-linecap="round"/>
+  <!-- 沙滩细节：贝壳 -->
+  <path d="M150,480 Q155,475 160,480 Q155,478 150,480Z" fill="#FFF8E7" stroke="#D4B896" stroke-width="0.8"/>
+  <path d="M600,470 Q605,465 610,470 Q605,468 600,470Z" fill="#FFF0DA" stroke="#D4B896" stroke-width="0.8"/>
+  <!-- 小沙堆 -->
+  <ellipse cx="480" cy="475" rx="15" ry="4" fill="#DDC08040"/>
+  <ellipse cx="200" cy="490" rx="10" ry="3" fill="#DDC08040"/>
+  <!-- 远处的海鸟 -->
+  <path d="M120,290 Q125,282 130,290" fill="none" stroke="#444" stroke-width="1.5"/>
+  <path d="M650,270 Q655,263 660,270" fill="none" stroke="#444" stroke-width="1.5"/>
+  <path d="M670,275 Q673,269 678,275" fill="none" stroke="#444" stroke-width="1.2"/>
+  <!-- 水花/泡沫在岸边 -->
+  <path d="M0,385 Q50,380 100,385 Q150,390 200,385 Q250,380 300,385 Q350,390 400,385 Q450,380 500,385 Q550,390 600,385" fill="none" stroke="#FFFFFF66" stroke-width="2"/>
+</svg>
